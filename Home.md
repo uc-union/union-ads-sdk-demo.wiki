@@ -266,9 +266,9 @@ UnionAdsSdk是广告SDK的初始化控制类，主要用于对SDK的初始化，
 ```
 public static void start(Context context)
 ```
-**使用**：广告SDK的初始化函数， 在Android应用程序Application的onCreate里调用。
-**参数**：
-`Context`： Android应用的Application Context
+<P>**使用**：广告SDK的初始化函数， 在Android应用程序Application的onCreate里调用。
+<P>**参数**：
+<P>`Context`： Android应用的Application Context
 
 
 ###5.2.2 AdRequest
