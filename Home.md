@@ -42,12 +42,12 @@ pub_apply->setup_env->access_api->debug->release
 目前Union广告SDK支持Facebook, Google和Union三个广告网络，开发者可以选择性的接入其中的一个或多个。
 ##4.1设置依赖工程及依赖库
 接入不同广告网络需要执行的操作如下：
-- **Google:**
+<p>**Google:**
 将Demo中的goole_play_service_lib工程导入Eclipse，并设置应用程序工程依赖此工程
-- **Facebook:**
+<p>**Facebook:**
 拷贝Demo工程libs目录下的audiencenetwork-x.x.x.jar及
 android-support-v4.jar
-- **Union:**
+<p>**Union:**
 拷贝Demo工程libs目录下的unionads-x.x.x.jar
 **注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。**
 ##4.2配置AndroidManifest.xml文件
