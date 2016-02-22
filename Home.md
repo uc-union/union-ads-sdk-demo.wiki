@@ -38,7 +38,7 @@ release=>operation: 产品发布上线
 pub_apply->setup_env->access_api->debug->release
 ```
 #4.环境配置
-注意：AdSdk Library要求Android 11 及以上SDK。
+<p>注意：AdSdk Library要求Android 11 及以上SDK。<p>
 目前Union广告SDK支持Facebook, Google和Union三个广告网络，开发者可以选择性的接入其中的一个或多个。
 ##4.1设置依赖工程及依赖库
 接入不同广告网络需要执行的操作如下：
@@ -114,10 +114,10 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
 
 ##5.1 API使用说明
 
-**注意：必须在应用程序Application的onCreate中调用UnionAdsSdk.start以启动和初始化广告SDK，如果没有Application,请创建一个。**
+<p>**注意：必须在应用程序Application的onCreate中调用UnionAdsSdk.start以启动和初始化广告SDK，如果没有Application,请创建一个。**<p>
 
 ###5.1.1 条幅广告(Banner)
-**注意： 目前条幅广告仅支持源码调用方式的API, 不支持直接在xml文件中配置的使用方式。**
+<p>**注意： 目前条幅广告仅支持源码调用方式的API, 不支持直接在xml文件中配置的使用方式。**<p>
 广告SDK以AndroidView的形式提供条幅广告，以方便应用开发者可以灵活的设置广告的位置和大小。
 条幅广告的使用代码示例如下：
 ```
@@ -142,7 +142,7 @@ adView.loadAd(adRequest);
 ###5.1.2 插屏广告(Interstitial)
 广告SDK以弹出对话框获或全屏UI的形式提供插屏广告。
 插屏广告的使用代码示例如下：
-**注意：在onAdLoaded的时候要调用广告InterstitialAd的show方法，否则广告不会展示。**
+<p>**注意：在onAdLoaded的时候要调用广告InterstitialAd的show方法，否则广告不会展示。**<p>
 ```
 final InterstitialAd interstitial = new InterstitialAd(MainActivity.this);  
 interstitial.setAdListener(new AdListener() {
@@ -197,7 +197,7 @@ AdRequest adRequest = AdRequest.newBuilder()
 nativeAd.loadAd(adRequest);
 ```
 DemoNativeAdView实现如下，具体可参考Demo:
-**注意：红色字体部分，包括设置将广告与展示广告的View相关联的逻辑。**
+<p>**注意：红色字体部分，包括设置将广告与展示广告的View相关联的逻辑。**<p>
 ```
 public class DemoNativeAdView extends FrameLayout {
 	private LinearLayout mContainer;
@@ -359,8 +359,8 @@ void onAdError(UnionAd ad, AdError error)
 ###5.2.5 AdError
 广告出错的错误信息。包括错误码和详细的错误信息。
 主要错误码如下：
-|错误码|对应值|	含义|
-|------|------|-----|
+|错误码|对应值|含义|
+|-----|------|---|
 |ERROR_CODE_NETWORK_ERROR|	1000|	网络错误|
 |ERROR_CODE_NO_FILL|	1001|	没有匹配的广告|
 |ERROR_CODE_INTERNAL_ERROR|	1002|	内部错误|
@@ -419,7 +419,7 @@ public List<Image> getCovers()
 **使用**：获取原生广告的封面大图信息。（多个）
 **返回值**：原生广告的封面大图信息。
 
-**注意：`getCover`与`getCovers`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover`获取多张中的其中一张，`getCovers`则可以获取所有封面图片。`getCovers`的使用场景通常为：开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。**
+<p>**注意：`getCover`与`getCovers`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover`获取多张中的其中一张，`getCovers`则可以获取所有封面图片。`getCovers`的使用场景通常为：开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。**<p>
 
 ###5.2.10 NativeAdRequestOptionBuilder
 原生广告请求参数的构建类，用来方便的构建原生广告请求中除了通用广告请求参数(pub, testDeviceId)之外的其他参数。
