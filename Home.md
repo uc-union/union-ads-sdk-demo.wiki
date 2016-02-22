@@ -4,7 +4,7 @@
 修订记录
 
 |归档日期|版本|说明|作者|
-|-------|----|----|----|
+|--------|----|----|----|
 |2015-12-7|1.0.1|新建文档|广告SDK|
 |2016-1-22|2.0.1|更新接口,删除Banner和NativeAd的show/hide接口|广告SDK|
 |2016-2-2|2.1.0|增加部分广告网络接入说明|广告SDK|
@@ -12,7 +12,7 @@
 #1.术语定义
 
 |术语 / 定义|英文对应词|含义|
-|--|--|--|
+|-----------|----------|----|
 |开发者|App Developer	|应用开发者|
 |广告提供商|AD Provider|广告提供商|
 |渠道标识|Pub id|对应不同广告类型的标识.如使用banner、插屏广告，在设置渠道标识时就要设置对应类型的Pub id|
@@ -263,51 +263,216 @@ public class DemoNativeAdView extends FrameLayout {
 UnionAdsSdk是广告SDK的初始化控制类，主要用于对SDK的初始化， 必须在程序Application的onCreate中调用。
 
 主要接口及参数说明：
-接口：
-使用：
-参数：
-返回值
+```
+public static void start(Context context)
+```
+**使用**：广告SDK的初始化函数， 在Android应用程序Application的onCreate里调用。
+**参数**：
+`Context`： Android应用的Application Context
+
 
 ###5.2.2 AdRequest
+AdRequest标识一个广告请求，用户可以通过AdReques.Builder设置广告请求的参数并生成。
+AdRequest.Builder主要接口及参数说明：
+```
+public static Builder pub(String pub)
+```
+**使用**：设置广告请求对应的pub。
+**参数**：
+`pub`： 要请求的广告对应的pub标识
+**返回值**：AdRequest.Builder实例对象。
 
+```
+public static Builder testDeviceId(String testDeviceId)
+```
+**使用**：设置广告请求需要的testDeviceId
+**参数**：
+`testDeviceId`： 通常是第三方广告SDK（facebook等）的测试请求参数，一般SDK会从Logcat输出相关testDeviceId的提示信息。
+**返回值**：AdRequest.Builder实例对象。
+
+```
+public static Builder withOption(AdRequestOption option)
+```
+**使用**：设置广告请求需要的附加参数
+**参数**：
+`options`： 要请求的广告所需的附加参数。目前只有Native广告需要设置附加参数，使用`AdRequestOption::newNativeBuilder()`构建`NativeAdRequestOptionBuilder`,并进一步构建参数选项。
+**返回值**：`AdRequest.Builder`实例对象。
 ###5.2.3 UnionAd
+标识一个广告，可以通过一个AdRequest加载广告内容。在使用中我们使用的是它的子类`BannerAdView`(Banner), `InterstitialAd`(插屏广告）, `NativeAd`（原生广告）。、
+
+主要接口及参数说明：
+```
+void setAdListener(AdListener adListener)
+```
+**使用**：设置广告事件监听器，用来监听广告加载的状态，广告是否被点击或打开等。
+**参数**：
+`adListener`： 广告加载监听器。
+
+```
+void loadAd(AdRequest adRequest)
+```
+**使用**：开始加载广告。
+**参数**：
+`adRequest`： 广告请求对象，包含着广告请求的参数
+
+```
+void stopLoading()
+```
+**使用**：停止广告加载。
 
 ###5.2.4 AdListener
+```
+void onAdLoaded(UnionAd ad)
+```
+**使用**：广告被成功加载。
+**参数**：
+`ad`： 被成功加载的广告对象。
 
+```
+void onAdClosed(UnionAd ad)
+```
+**使用**：广告被关闭。
+**参数**：
+`ad`： 被关闭的广告。
+
+```
+void onAdOpened(UnionAd ad)
+```
+**使用**：广告被打开。
+**参数**：
+`ad`： 被打开的广告。
+
+```
+void onAdClicked(UnionAd ad)
+```
+**使用**：广告被点击。
+**参数**：
+`ad`： 被点击的广告。
+
+```
+void onAdError(UnionAd ad, AdError error)
+```
+**使用**：广告加载出错。
+**参数**：
+`ad`： 广告加载出错的广告
+`error`： 广告出错信息
 ###5.2.5 AdError
-
+广告出错的错误信息。包括错误码和详细的错误信息。
+主要错误码如下：
+|错误码|对应值|	含义|
+|------|------|-----|
+|ERROR_CODE_NETWORK_ERROR|	1000|	网络错误|
+|ERROR_CODE_NO_FILL|	1001|	没有匹配的广告|
+|ERROR_CODE_INTERNAL_ERROR|	1002|	内部错误|
+|ERROR_CODE_SERVER_ERROR|	1003|	服务器错误|
+|ERROR_CODE_REMOTE_CLOSED|	1004|	远端被关闭|
 ###5.2.6 BannerAdView
-
+条幅广告，接口描述见UnionAd。
 ###5.2.7 InterstitialAd
-
+插屏广告，接口描述见UnionAd，需要注意的是在onAdLoaded的时候调用其show方法。
 ###5.2.8 NativeAd
-
+原生广告，接口描述见UnionAd。
+原生广告在被加载之后，会以NativeAdAssets的形式将原生数据返回，NativeAdAssets相关的接口见NativeAdAssets。
 ###5.2.9 NativeAdAssets
+原生广告返回的数据，包括广告的标题，详细描述，一个图标和一张封面图。图片以Image对象的形式返回，如果在请求广告的时候设置了requestExtraResource,则广告SDK会自动下载响应的图片，并以drawable的形式返回，如果没有设置，则drawable为空，可以通过Image.getUrl获取图片地址。
+主要接口及参数说明：
+
+```
+public String getTitle()
+```
+**使用**：获取原生广告的标题。
+**返回值**：原生广告的标题。
+
+```
+public String getDescription()
+```
+**使用**：获取原生广告的广告详细描述信息。
+**返回值**：原生广告的广告详细描述信息。
+
+```
+public Image getIcon()
+```
+**使用**：获取原生广告图标。
+**返回值**：原生广告的图标。
+
+```
+public Double  getRating()
+```
+**使用**：获取评分。
+**返回值**：原生广告的评分信息，一般对应应用型广告。
+
+```
+public String getPrice()
+```
+**使用**：获取价格信息。
+**返回值**：原生广告的价格信息
+
+```
+public Image getCover()
+```
+**使用**：获取原生广告的封面大图.(一个）
+**返回值**：原生广告的封面大图。
+
+```
+public List<Image> getCovers()
+```
+**使用**：获取原生广告的封面大图信息。（多个）
+**返回值**：原生广告的封面大图信息。
+
+**注意：`getCover`与`getCovers`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover`获取多张中的其中一张，`getCovers`则可以获取所有封面图片。`getCovers`的使用场景通常为：开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。**
 
 ###5.2.10 NativeAdRequestOptionBuilder
+原生广告请求参数的构建类，用来方便的构建原生广告请求中除了通用广告请求参数(pub, testDeviceId)之外的其他参数。
+AdRequest.Builder主要接口及参数说明：
 
+主要接口及参数说明：
+
+```
+public NativeAdRequestOptionBuilder requestExtraResource(bool switcher)
+```
+**使用**：只用于原生广告， 设置是否需要请求大图资源，对于自定义的广告位，如果小图标和文字足够，则没有必要浪费资源去请求大图资源，则可设置此标志位为false, 默认为true.
+**参数**：
+`switcher`:是否请求大图资源。
+
+```
+public NativeAdRequestParamBuilder requestCoverImageSize(int width, int height)
+```
+**使用**：只用设置请求封面大图的最佳尺寸。
+**参数**：
+`width`:宽度,像素为单位。
+`height`:高度,像素为单位。
 #6.打包发布
 
 ##6.1 打包前检查
-
+请检查是否已经按文档的步骤嵌入了广告SDK，包括AndroidManifest.xml的配置、初始化接口的调用、各个广告接口的使用以及是否正确使用对应广告类型的渠道ID。
 ##6.2 测试
 
 ###6.2.1测试注意事项	
+广告SDK目前支持Facebook, Google和U盟三个源的广告，并根据一定策略选择广告并返回给用户进行展示。如果要展示相应源的广告，除了在广告SDK后台需要配置之外，客户端测试设备也需要满足如下测试条件：
 
+Google广告测试：安装最新版本google-play-service。
+Facebook广告测试：安装最新版facebook并登录。
 ###6.2.2测试方法
-
+打开手机网络（WIFI或移动网络），并在手机上运行测试是否可以正常获取广告。
+如果正确的获取到广告，则会展示如下广告内容（Native广告的展现样式依开发者自定义为准）：
+1　条幅广告示例：
+2　插屏广告示例：
+3　原生广告示例：
 #7.常见问题
 
 ##7.1 环境配置问题
 
 ###7.1.1 广告SDK使用哪种字符编码
-
+广告SDK使用UTF-8字符编码,在嵌入广告以及导入示例程序的时候请使用UTF-8编程环境，否则会出现乱码情况。
 ###7.1.2 广告SDK兼容Android系统SDK的哪些版本
-
+广告Android SDK兼容Android 系统API Level 11及以上版本SDK.
 ###7.1.3 渠道ID错误使用
-
+如果在展示广告时，使用错误的pub id，显示的广告会异常。出现该情况时，请检查展示广告使用的pub id是否正确。例如，使用banner、插屏广告，展示广告时需要使用两个不同的pub id，以区分不同类型的广告。
 ###7.1.4 全新安装首次启动崩溃
-
+在部分6.0设备上，全新安装首次启动会出现启动崩溃的状况，这是Android系统的一个bug,该bug的表现是Application.onCreate未被调用，导致广告SDK核心初始化流程未被调用，从而引起崩溃。
+后续版本中SDK会在内部增加对该问题的处理， 对于开发者来说，一个解决方案是**在AndroidManifest.xml中将Application的allowbackup属性设置为false**。
+关于相关该bug的部分讨论见：
+[https://code.google.com/p/android-developer-preview/issues/detail?id=2965][1]
 ##7.2 联系我们
 
-
+如果您在使用广告Android SDK 的过程中遇到了问题，或者对于SDK有任何宝贵的改进意见，欢迎联系我们的企业客服，我们将竭诚为您服务。
