@@ -27,7 +27,7 @@
 
 #3.总体接入流程
 如下为广告SDK接入开发流程，请严格按照流程接入。
-
+![接入流程图](https://github.com/uc-union/union-ads-sdk-demo/wiki/jieru-sequence.png)
 ```flow
 pub_apply=>start: pub申请
 setup_env=>operation: 开发环境搭建（加入工程，清单及权限）
@@ -456,8 +456,11 @@ Facebook广告测试：安装最新版facebook并登录。
 打开手机网络（WIFI或移动网络），并在手机上运行测试是否可以正常获取广告。
 如果正确的获取到广告，则会展示如下广告内容（Native广告的展现样式依开发者自定义为准）：
 1　条幅广告示例：
+![条幅广告示例](https://github.com/uc-union/union-ads-sdk-demo/wiki/banner.png)
 2　插屏广告示例：
+![插屏广告示例](https://github.com/uc-union/union-ads-sdk-demo/wiki/interstitial.png)
 3　原生广告示例：
+![原生广告示例](https://github.com/uc-union/union-ads-sdk-demo/wiki/native.png)
 #7.常见问题
 
 ##7.1 环境配置问题
