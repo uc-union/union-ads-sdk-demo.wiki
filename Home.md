@@ -49,7 +49,7 @@ pub_apply->setup_env->access_api->debug->release
 android-support-v4.jar
 <p>**Union:**
 拷贝Demo工程libs目录下的unionads-x.x.x.jar
-**注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。**
+<p>**注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。**
 ##4.2配置AndroidManifest.xml文件
 
  1. 加入相关权限设置 
