@@ -76,6 +76,7 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
 ```
 <p>**Union:**
 无
+
 ##4.3配置代码混淆规则
 接入不同广告网络需要在混淆配置文件中加入的内容如下：
 <p>**Google:**
@@ -90,7 +91,6 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
 }
 ```
 <p>**Facebook:**
-在<application>标签中加入以下子标签：
 ```
 #For Facebook classes
 -keep public class com.facebook.ads.**{
