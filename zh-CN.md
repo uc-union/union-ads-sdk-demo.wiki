@@ -190,7 +190,7 @@ AdRequest adRequest = AdRequest.newBuilder()
 nativeAd.loadAd(adRequest);
 ```
 DemoNativeAdView实现如下，具体可参考Demo:
-<p>**注意：红色字体部分，包括设置将广告与展示广告的View相关联的逻辑。**<p>
+<p>**注意：registerViewForInteraction将广告与展示广告的View关联起来。**<p>
 ```
 public class DemoNativeAdView extends FrameLayout {
 	private LinearLayout mContainer;
