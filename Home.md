@@ -54,6 +54,7 @@ android-support-v4.jar
  2. 在application节点中加入google ad和facebook
     ad相关的meta-data和Activity信息。
 接入不同广告网络需要执行的操作如下：
+
 <p>**Google:**
 在<Application>标签中加入以下子标签：
 ```
