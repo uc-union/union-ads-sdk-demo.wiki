@@ -475,7 +475,7 @@ Facebook广告测试：安装最新版facebook并登录。
 在部分6.0设备上，全新安装首次启动会出现启动崩溃的状况，这是Android系统的一个bug,该bug的表现是Application.onCreate未被调用，导致广告SDK核心初始化流程未被调用，从而引起崩溃。
 后续版本中SDK会在内部增加对该问题的处理， 对于开发者来说，一个解决方案是**在AndroidManifest.xml中将Application的allowbackup属性设置为false**。
 关于相关该bug的部分讨论见：
-[https://code.google.com/p/android-developer-preview/issues/detail?id=2965][1]
+[https://code.google.com/p/android-developer-preview/issues/detail?id=2965](https://code.google.com/p/android-developer-preview/issues/detail?id=2965)
 ##7.2 联系我们
 
 如果您在使用广告Android SDK 的过程中遇到了问题，或者对于SDK有任何宝贵的改进意见，欢迎联系我们的企业客服，我们将竭诚为您服务。
