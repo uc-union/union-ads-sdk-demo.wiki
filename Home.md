@@ -314,6 +314,9 @@ void stopLoading()
 <P>**使用**：停止广告加载。
 
 ###5.2.4 AdListener
+广告事件监听器，监听广告加载的过程和结果，比如广告加载是否成功，广告是否被点击等。
+
+主要接口及参数说明：
 ```
 void onAdLoaded(UnionAd ad)
 ```
