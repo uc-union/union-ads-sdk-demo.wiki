@@ -28,15 +28,7 @@
 #3.总体接入流程
 如下为广告SDK接入开发流程，请严格按照流程接入。
 ![接入流程图](https://github.com/uc-union/union-ads-sdk-demo/wiki/jieru-sequence.png)
-```flow
-pub_apply=>start: pub申请
-setup_env=>operation: 开发环境搭建（加入工程，清单及权限）
-access_api=>operation: 接入API
-debug=>operation: 联调，测试
-release=>operation: 产品发布上线
 
-pub_apply->setup_env->access_api->debug->release
-```
 #4.环境配置
 <p>注意：AdSdk Library要求Android 11 及以上SDK。<p>
 目前Union广告SDK支持Facebook, Google和Union三个广告网络，开发者可以选择性的接入其中的一个或多个。
@@ -62,7 +54,7 @@ android-support-v4.jar
  2. 在application节点中加入google ad和facebook
     ad相关的meta-data和Activity信息。
 接入不同广告网络需要执行的操作如下：
-**Google:**
+<p>**Google:**
 在<Application>标签中加入以下子标签：
 ```
 <meta-data
@@ -74,18 +66,18 @@ android-support-v4.jar
 screenLayout|uiMode|screenSize|smallestScreenSize"
   android:theme="@android:style/Theme.Translucent" />
 ```
-**Facebook:**
+<p>**Facebook:**
 在<application>标签中加入以下子标签：
 ```
 <activity
   android:name="com.facebook.ads.InterstitialAdActivity"
   android:configChanges="keyboardHidden|orientation|screenSize" />
 ```
-**Union:**
+<p>**Union:**
 无
 ##4.3配置代码混淆规则
 接入不同广告网络需要在混淆配置文件中加入的内容如下：
-**Google:**
+<p>**Google:**
 ```
 # For Google Play Services
 -keep public class com.google.android.gms.ads.**{
@@ -96,7 +88,7 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
    public *;
 }
 ```
-**Facebook:**
+<p>**Facebook:**
 在<application>标签中加入以下子标签：
 ```
 #For Facebook classes
@@ -104,7 +96,7 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
    public *;
 }
 ```
-**Union:**
+<p>**Union:**
 ```
 -keep public class au.gp.** { *; }
 -dontwarn com.ucweb.union.**
@@ -165,11 +157,11 @@ AdRequest adRequest = AdRequest.newBuilder()
 interstitial.loadAd(adRequest);
 ```
 ###5.1.3 原生广告(Native Ad)
-原生广告是广告SDK提供的可定制性最强的广告，广告SDK只将广告相关的资源返回给应用开发者，由应用开发者自定义其位置，大小和排版。需要注意的是，由于广告SDK内部需要处理一些广告相关的事件，需要应用开发者通过**registerViewForInteraction**将最终展现广告的View与原生广告关联起来。
-原生广告在发起请求的时候如果使用AdRequestOption.requestCoverImageSize指定广告的大小（广告封面大图的大小），广告SDK会找出与该尺寸最接近的广告返回。
-默认情况下，原生广告是会下载好封面大图的图片资源（如果有）的，如果在发起请求的时候指定不需要请求封面大图(使用AdRequestOption.requestExtraResource)，则广告SDK就不会下载该封面大图，用户需要自行下载。
+<p>原生广告是广告SDK提供的可定制性最强的广告，广告SDK只将广告相关的资源返回给应用开发者，由应用开发者自定义其位置，大小和排版。需要注意的是，由于广告SDK内部需要处理一些广告相关的事件，需要应用开发者通过**registerViewForInteraction**将最终展现广告的View与原生广告关联起来。
+<p>原生广告在发起请求的时候如果使用AdRequestOption.requestCoverImageSize指定广告的大小（广告封面大图的大小），广告SDK会找出与该尺寸最接近的广告返回。
+<p>默认情况下，原生广告是会下载好封面大图的图片资源（如果有）的，如果在发起请求的时候指定不需要请求封面大图(使用AdRequestOption.requestExtraResource)，则广告SDK就不会下载该封面大图，用户需要自行下载。
 
-原生广告的使用代码示例如下：
+<p>原生广告的使用代码示例如下：
 ```
 final NativeAd nativeAd = new NativeAd(
         MainActivity.this);
