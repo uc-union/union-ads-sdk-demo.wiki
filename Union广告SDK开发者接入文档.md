@@ -32,7 +32,7 @@
 
 #4.环境配置
 
-注意：AdSdk Library要求Android 11 及以上SDK。
+>：AdSdk Library要求Android 11 及以上SDK。    
 
 目前Union广告SDK支持Facebook, Google和Union三个广告网络，开发者可以选择性的接入其中的一个或多个。
 
@@ -49,7 +49,7 @@ android-support-v4.jar
 **Union:**
 拷贝Demo工程libs目录下的unionads-x.x.x.jar
 
-**注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。**
+>注意：广告SDK本次发布支持的是FaceBook广告SDK的4.8.2版本，请不要下载其他版本替换。   
 
 ##4.2配置AndroidManifest.xml文件
 
@@ -124,11 +124,12 @@ screenLayout|uiMode|screenSize|smallestScreenSize"
 
 ##5.1 API使用说明
 
-**注意：必须在应用程序`Application`的`onCreate`中调用`UnionAdsSdk.start`以启动和初始化广告SDK，如果没有`Application`,请创建一个。**
+>注意：必须在应用程序`Application`的`onCreate`中调用`UnionAdsSdk.start`以启动和初始化广告SDK，如果没有`Application`,请创建一个。
+
 
 ###5.1.1 条幅广告(Banner)
 
-**注意： 目前条幅广告仅支持源码调用方式的API, 不支持直接在xml文件中配置的使用方式。**
+>注意： 目前条幅广告仅支持源码调用方式的API, 不支持直接在xml文件中配置的使用方式。   
 
 广告SDK以AndroidView的形式提供条幅广告，以方便应用开发者可以灵活的设置广告的位置和大小。
 条幅广告的使用代码示例如下：
@@ -158,7 +159,7 @@ adView.loadAd(adRequest);
 
 插屏广告的使用代码示例如下：
 
-**注意：在onAdLoaded的时候要调用广告InterstitialAd的show方法，否则广告不会展示。**
+>注意：在onAdLoaded的时候要调用广告InterstitialAd的show方法，否则广告不会展示。   
 
 ```java
 final InterstitialAd interstitial = new InterstitialAd(MainActivity.this);  
@@ -221,7 +222,7 @@ nativeAd.loadAd(adRequest);
 
 DemoNativeAdView实现如下，具体可参考Demo:
 
-**注意：registerViewForInteraction将广告与展示广告的View关联起来。**
+>注意：registerViewForInteraction将广告与展示广告的View关联起来。   
 
 ```java
 public class DemoNativeAdView extends FrameLayout {
@@ -502,7 +503,7 @@ public List<Image> getCovers()
 **使用**：获取原生广告的封面大图信息。（多个）  
 **返回值**：原生广告的封面大图信息。
 
-**注意：`getCover`与`getCovers`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover`获取多张中的其中一张，`getCovers`则可以获取所有封面图片。`getCovers`的使用场景通常为：开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。**
+>注意：`getCover`与`getCovers`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover`获取多张中的其中一张，`getCovers`则可以获取所有封面图片。`getCovers`的使用场景通常为：开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。     
 
 ###5.2.10 NativeAdRequestOptionBuilder
 
