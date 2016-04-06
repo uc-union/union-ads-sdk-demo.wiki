@@ -40,6 +40,7 @@ dependencies {
     <!-- Include required permissions for Google Mobile Ads to run-->
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+
     <application android:label="@string/app_name" >
         ...
         <!--This meta-data tag is required to use Google Play Services.-->
@@ -54,7 +55,7 @@ dependencies {
 
 3. 在`proguard.pro`中添加下述内容
 
-    ```pro
+    ```
     -keep class * extends java.util.ListResourceBundle {
         protected java.lang.Object[][] getContents();
     }
