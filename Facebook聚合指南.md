@@ -68,5 +68,12 @@ AudienceNetwork.aar
     </application>
     ```
 
+4. 在`proguard.pro`中添加下述内容
+
+    ```
+    -dontwarn com.facebook.ads.internal.**
+    ```
+
+
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle
