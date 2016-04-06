@@ -54,7 +54,7 @@ dependencies {
 
 3. 在`proguard.pro`中添加下述内容
 
-    ```proguard
+    ```pro
     -keep class * extends java.util.ListResourceBundle {
         protected java.lang.Object[][] getContents();
     }
