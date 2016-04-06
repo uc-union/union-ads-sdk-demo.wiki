@@ -28,7 +28,11 @@ dependencies {
 }
 ```
 
+**详情请参考 [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
+
 ### Eclipse
+
+> 注意： 如果开发者是使用Android Studio，可以跳过本节
 
 需要从Facebook官网的[下载页面](https://developers.facebook.com/docs/android/downloads#direct-downloads)下载对应的SDK
 
@@ -47,13 +51,20 @@ AudienceNetwork.aar
 并按照下述步骤操作:
 
 1. 将`classes.jar`改名并放到`libs`目录中
-2. 将`AndroidManifest.xml`的内容合并到应用开发者自己工程的`AndroidManifest.xml`中
-3. 将`proguard.txt`的内容合并到应用开发者自己工程的`proguard.pro`中
-4. 如需接入插屏广告，还需在`AndroidManifest.xml`中添加下述内容
-```xml
-<application android:label="@string/app_name">
-    ...
-    <activity android:name="com.facebook.ads.InterstitialAdActivity"
-        android:configChanges="keyboardHidden|orientation|screenSize" />
-</application>
-```
+2. 将`proguard.txt`的内容合并到应用开发者自己工程的`proguard.pro`中
+3. 在`AndroidManifest.xml`中添加下述内容
+
+    ```xml
+    <!-- Include required permissions -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    
+    <application android:label="@string/app_name">
+        ...
+        <activity android:name="com.facebook.ads.InterstitialAdActivity"
+            android:configChanges="keyboardHidden|orientation|screenSize" />
+    </application>
+    ```
+
+[global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle
