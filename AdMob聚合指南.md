@@ -26,7 +26,7 @@ dependencies {
 }
 ```
 
-**详情请参考 [app/build.gradle][app-gradle]**
+**详见 [app/build.gradle][app-gradle]**
 
 ### Eclipse
 

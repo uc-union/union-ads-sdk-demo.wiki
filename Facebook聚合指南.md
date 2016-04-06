@@ -28,7 +28,19 @@ dependencies {
 }
 ```
 
-**详情请参考 [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
+**详见 [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
+
+还需要在`AndroidManifest.xml`中添加下述内容
+
+```xml
+<application android:label="@string/app_name">
+    ...
+    <activity android:name="com.facebook.ads.InterstitialAdActivity"
+        android:configChanges="keyboardHidden|orientation|screenSize" />
+</application>
+```
+
+**详见 [AndroidManifest.xml][app-android-manifest-xml]**
 
 ### Eclipse
 
@@ -77,3 +89,4 @@ AudienceNetwork.aar
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle
+[app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml
