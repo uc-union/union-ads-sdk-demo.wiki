@@ -215,9 +215,9 @@ nativeAd.loadAd(adRequest);
 
 **更多例子代码请参考：[NativeFragment][native-java]**
 
-# 6. 常见问题
+# 6. FAQ
 
-**详见 [[常见问题]]**
+**详见 [[FAQ]]**
 
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle
