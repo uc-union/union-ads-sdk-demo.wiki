@@ -18,7 +18,7 @@ repositories {
 }
 ```
 
-> Note：Developers in China can use domestic mirror resources, such as  [开源中国Maven库] (http://maven.oschina.net/help.html) if the official Maven site is too slow to connect.
+> Note：Developers in China can use domestic mirror resources, such as  [OsChina Maven] (http://maven.oschina.net/help.html) if the official Maven site is too slow to connect.
 
 Add `dependencies` Dependency
 
