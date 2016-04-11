@@ -2,15 +2,15 @@
 
 ***
 
-## 介绍
+## Introduction
 
-详见[Facebook官网](https://developers.facebook.com/docs/audience-network)
+For more details please go to [Facebook website](https://developers.facebook.com/docs/audience-network)
 
-## 接入指南
+## Integration Guide
 
-### Android Studio (强烈推荐)
+### Android Studio (Highly recommended)
 
-在`build.gradle`中加入`repositories`信息
+Add `repositories` info to `build.gradle` 
 
 ```gradle
 repositories {
@@ -18,9 +18,9 @@ repositories {
 }
 ```
 
-> 注意：对于中国境内的开发者，如果连接官方maven的速度较慢，可以考虑使用国内的镜像资源，如 [开源中国Maven库](http://maven.oschina.net/help.html)
+> Note：Developers in China can use domestic mirror resources, such as  [开源中国Maven库] (http://maven.oschina.net/help.html) if the official Maven site is too slow to connect.
 
-添加`dependencies`依赖
+Add `dependencies` Dependency
 
 ```gradle
 dependencies {
@@ -28,9 +28,9 @@ dependencies {
 }
 ```
 
-**详见 [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
+**For more details: [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
 
-还需要在`AndroidManifest.xml`中添加下述内容
+Add the following contents to `AndroidManifest.xml`
 
 ```xml
 <application android:label="@string/app_name">
@@ -40,17 +40,17 @@ dependencies {
 </application>
 ```
 
-**详见 [AndroidManifest.xml][app-android-manifest-xml]**
+**For more details: [AndroidManifest.xml][app-android-manifest-xml]**
 
 ### Eclipse
 
-> 注意： 如果开发者是使用Android Studio，可以跳过本节
+> Note： If you use Android Studio，you can skip this section.
 
-需要从Facebook官网的[下载页面](https://developers.facebook.com/docs/android/downloads#direct-downloads)下载对应的SDK
+Download the corresponding SDK from official Facebook site [Download Page](https://developers.facebook.com/docs/android/downloads#direct-downloads)
 
-> 注意：新版的Facebook SDK均采用aar格式
+> Note：New Facebook SDK uses aar format
 
-把`AudienceNetwork.aar`在本地解压，得到如下目录结构
+Decompress `AudienceNetwork.aar` locally，you'll get the following directory structure.
 
 ```
 AudienceNetwork.aar
@@ -60,13 +60,13 @@ AudienceNetwork.aar
     |--classes.jar
 ```
 
-并按照下述步骤操作:
+Follow the steps below,
 
-1. 将`classes.jar`改名并放到`libs`目录中
+1. Rename `classes.jar` and put it in the `libs` directory
 
-2. 将`proguard.txt`的内容合并到应用开发者自己工程的`proguard.pro`中
+2. Merge the content of `proguard.txt` into `proguard.pro` of the developer's project.
 
-3. 在`AndroidManifest.xml`中添加下述内容
+3. Add the following content to `AndroidManifest.xml`
 
     ```xml
     <!-- Include required permissions -->
