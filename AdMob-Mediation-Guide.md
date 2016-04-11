@@ -2,23 +2,23 @@
 
 ***
 
-## 介绍
+## Introduction
 
-详见[Google AdMob官网](https://developers.google.com/admob/android/quick-start)
+For more details please visit [Google AdMob official site](https://developers.google.com/admob/android/quick-start)
 
-## 接入指南
+## Integration Guide
 
-### 下载Google Repository
+### Download Google Repository
 
 SDK Manager
 
 ![SDK Manager](https://github.com/uc-union/union-ads-sdk-demo/wiki/sdk-google-repository.png)
 
-在 Android SDK Manager 窗口中，选择 `Extras` 文件夹下的 `Google Repository`，然后按 **Install Packages（安装程序包）**并接受许可协议以开始下载。如果 **Install Packages（安装程序包）**按钮不能使用，请不要担心。这恰恰说明您已经拥有最新版本，因此无需在 SDK Manager 中进行任何操作。
+In the Android SDK Manager window，select `Extras`> `Google Repository`, and click on **Install Packages** start to download after accepting the license agreement。If the **Install Packages** button cannot be used，don't worry. It means you have the latest version already. You don't need to take any action in SDK Manger. 
 
-### Android Studio (强烈推荐)
+### Android Studio (Highly recommended)
 
-在`build.gradle`中添加`dependencies`依赖
+Add `dependencies` to `build.gradle`
 
 ```gradle
 dependencies {
@@ -26,15 +26,15 @@ dependencies {
 }
 ```
 
-**详见 [app/build.gradle][app-gradle]**
+**For more details: [app/build.gradle][app-gradle]**
 
 ### Eclipse
 
-> 注意： 如果开发者是使用Android Studio，可以跳过本节
+> Note： if you use Android Studio，you can skip this section.
 
-1. 把 `<android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/` 下的导入到当前开发项目即可。
+1. Import the content under `<android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/` 下into current project.
 
-2. 在`AndroidManifest.xml`中添加下述内容
+2. Add the following content to `AndroidManifest.xml`
 
     ```xml
     <!-- Include required permissions for Google Mobile Ads to run-->
@@ -53,7 +53,7 @@ dependencies {
     </application>
     ```
 
-3. 在`proguard.pro`中添加下述内容
+3. Add the following content to `proguard.pro`
 
     ```
     -keep class * extends java.util.ListResourceBundle {
