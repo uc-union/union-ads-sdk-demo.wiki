@@ -27,13 +27,13 @@
 
 > 最低系统要求为Android 11。    
 
-**注意：SDK采用aar格式, 并且发布在 [GitHub](https://github.com/uc-union/union-ads-maven-repository)**
+**Note: SDK is in the aar format, and will be released on [GitHub](https://github.com/uc-union/union-ads-maven-repository)**
 
-## 4.1. Android Studio (强烈推荐)
+## 4.1. Android Studio (Strongly recommended)
 
-> 如使用Eclipse作为开发环境，请直接阅读 [4.2. Eclipse](#42-eclipse)
+> If you employ Eclipse as the development environment, please go to [4.2. Eclipse](#42-eclipse)
 
-在`build.gradle`文件中加入下述`repositories`信息
+Add the following `repositories` info to `build.gradle`
 
 ```gradle
 repositories {
@@ -43,7 +43,7 @@ repositories {
 }
 ```
 
-添加`dependencies`依赖
+Add`dependencies` dependency
 
 ```gradle
 dependencies {
@@ -51,13 +51,13 @@ dependencies {
 }
 ```
 
-**详见 [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
+**For more details [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
 
 ## 4.2. Eclipse
 
-> 注意： 如果开发者是使用Android Studio，可以跳过本节
+> Note：If you use Android Studio, you can skip this section.
 
-把aar下载到本地并解压得到如下目录布局
+Download aar to local directory and decompress, you'll get the following directory layout.
 
 ```
 unionads_xxx.aar
@@ -67,28 +67,28 @@ unionads_xxx.aar
     |--classes.jar
 ```
 
-并按照下述步骤操作:
+Follow the steps below,
 
-1. 将`classes.jar`改名成`unionads.jar`并放到`libs`目录中
+1. Rename `classes.jar` to `unionads.jar`, and put it in the `libs` directory
 
-2. 将`AndroidManifest.xml`的内容合并到应用开发者自己工程的`AndroidManifest.xml`中
+2. Merge `AndroidManifest.xml` into `AndroidManifest.xml` of the developer's project
 
-3. 将`proguard.txt`的内容合并到应用开发者自己工程的`proguard.pro`中
+3. Merge `proguard.txt` into `proguard.pro` of the developer's project.
 
-## 4.3. 聚合第三方广告网络
+## 4.3. Aggregate third-party ad network inventory
 
-Union广告SDK支持聚合Facebook和AdMob的广告,开发者可根据自己的需求选择聚合其中的一个或多个。
+Union Ad SDK supports the aggregation of inventories of Facebook and AdMob, you can choose to aggregate one or more of them based on your needs.
 
-- **[[Facebook聚合指南]]**
-- **[[AdMob聚合指南]]**
+- **[[Facebook Aggregation Guide]]**
+- **[[AdMob Aggregation Guide]]**
 
 # 5. 广告API接入说明
 
 **详细的API说明详见 [[API说明-2.2]]**
 
-## 5.1. 初始化SDK
+## 5.1. Initialize SDK
 
-必须在应用程序`Application`的`onCreate()`中调用`UnionAdsSdk.start()`以启动和初始化广告SDK
+Use `UnionAdsSdk.start()` in `onCreate()` of `Application` to activate and initialize Ad SDK
 
 ```java
 public class MyApplication extends Application {
@@ -100,9 +100,9 @@ public class MyApplication extends Application {
 }
 ```
 
->注意：如果应用没有定义`Application`，需要自己派生一个并在`AndroidManifest.xml`中定义
+>Note：If `Application` is not defined by the app，you need to derive one and define it in `AndroidManifest.xml`
 
-**更多例子代码请参考：[UnionAdsSdkSampleApp][app-java] & [AndroidManifest.xml][app-android-manifest-xml]**
+**For more sample codes, please refer to：[UnionAdsSdkSampleApp][app-java] & [AndroidManifest.xml][app-android-manifest-xml]**
 
 ### 5.2. 条幅广告(Banner)
 
@@ -135,9 +135,9 @@ AdRequest adRequest = AdRequest.newBuilder()
 adView.loadAd(adRequest);
 ```
 
->注意： 目前条幅广告仅支持源码调用方式的API, 不支持直接在xml文件中配置的使用方式。   
+>Note： Currently, banner ads only support using API via source-code. Banner ads do not support using API through direct configuration in xml file. 
 
-**更多例子代码请参考：[BannerFragment][banner-java]**
+**For more sample codes, please refer to：[BannerFragment][banner-java]**
 
 ### 5.3. 插屏广告(Interstitial)
 
@@ -173,7 +173,7 @@ interstitial.loadAd(adRequest);
 
 >注意：在`onAdLoaded`的时候要调用广告**InterstitialAd**的`show()`方法，否则广告不会展示。   
 
-**更多例子代码请参考：[InterstitialFragment][interstitial-java]**
+**For more sample codes, please refer to：[InterstitialFragment][interstitial-java]**
 
 ### 5.4. 原生广告(Native Ad)
 
@@ -181,7 +181,7 @@ interstitial.loadAd(adRequest);
 
 原生广告在发起请求的时候如果使用`AdRequestOption.requestCoverImageSize()`指定广告的大小（广告封面大图的大小），广告SDK会找出与该尺寸最接近的广告返回。
 
->注意：默认情况下，原生广告不会加载图片资源，如有需要，应用开发者可以使用SDK提供的`ImageDownloader`来加载图片资源。
+>Note：Native ads will not load images by default，you can use `ImageDownloader` provided by the SDK to load images, if necessary.
 
 原生广告的使用代码示例如下：
 
@@ -213,7 +213,7 @@ AdRequest adRequest = AdRequest.newBuilder()
 nativeAd.loadAd(adRequest);
 ```
 
-**更多例子代码请参考：[NativeFragment][native-java]**
+**`ImageDownloader`：[NativeFragment][native-java]**
 
 # 6. FAQ
 
