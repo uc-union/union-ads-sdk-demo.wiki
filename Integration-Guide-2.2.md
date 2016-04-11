@@ -29,7 +29,7 @@
 
 **Note: SDK is in the aar format, and will be released on [GitHub](https://github.com/uc-union/union-ads-maven-repository)**
 
-## 4.1. Android Studio (Strongly recommended)
+## 4.1. Android Studio (Highly recommended)
 
 > If you employ Eclipse as the development environment, please go to [4.2. Eclipse](#42-eclipse)
 
