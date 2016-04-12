@@ -54,7 +54,7 @@ Decompress `AudienceNetwork.aar` locally，you'll get the following directory st
 
 ```
 AudienceNetwork.aar
-    |--(目录)
+    |--(Directories)
     |--AndroidManifest.xml
     |--proguard.txt
     |--classes.jar
