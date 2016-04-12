@@ -12,8 +12,8 @@
 
 - [[Facebook聚合指南]]
 - [[AdMob聚合指南]]
-- [[Facebook Mediation Guide]]
-- [[AdMob Mediation Guide]]
+- [[Facebook Aggregation Guide]]
+- [[AdMob Aggregation Guide]]
 
 **[常见问题/FAQ]**
 - [[常见问题]]
