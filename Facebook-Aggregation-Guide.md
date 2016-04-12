@@ -1,4 +1,4 @@
-### Facebook Mediation Guide
+### Facebook Aggregation Guide
 
 ***
 
