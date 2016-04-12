@@ -32,7 +32,7 @@ dependencies {
 
 > Note： if you use Android Studio，you can skip this section.
 
-1. Import the content under `<android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/` 下into current project.
+1. Import the content under `<android-sdk>/extras/google/google_play_services/libproject/google-play-services_lib/` into current project.
 
 2. Add the following content to `AndroidManifest.xml`
 
