@@ -1,4 +1,4 @@
-### AdMob Mediation Guide
+### AdMob Aggregation Guide
 
 ***
 

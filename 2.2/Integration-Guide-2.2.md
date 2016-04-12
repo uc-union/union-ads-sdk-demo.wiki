@@ -61,7 +61,7 @@ Download aar to local directory and decompress, you'll get the following directo
 
 ```
 unionads_xxx.aar
-    |--(目录)
+    |--(Directories)
     |--AndroidManifest.xml
     |--proguard.txt
     |--classes.jar
