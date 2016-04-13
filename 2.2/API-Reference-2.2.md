@@ -2,13 +2,13 @@
 
 ***
 
-# API相关接口类及参数说明
+# ARelevant Interfaces and Parameters for API
 
 ## UnionAdsSdk
 
-UnionAdsSdk是广告SDK的初始化控制类，主要用于对SDK的初始化， 必须在程序`Application`的`onCreate()`中调用。
+UnionAdsSDK is the initialization control class of ad SDK, which is mainly used for the initialization of SDK. It needs to be used in Application. onCreate. 
 
-主要接口及参数说明：
+Main interface and parameter, 
 
 ***
 
@@ -16,16 +16,15 @@ UnionAdsSdk是广告SDK的初始化控制类，主要用于对SDK的初始化，
 public static void start(Context context)
 ```
 
-**使用**：广告SDK的初始化函数， 在Android应用程序`Application`的`onCreate`里调用。  
-**参数**：
-`Context`： Android应用的Application Context
+**Instruction**：MediationSDK is the initialization control class of ad SDK. It needs to be called in Application. onCreate. 
+**Parameter**：
+`Context`： Application Context for Android App.
 
 
 ## AdRequest
 
-AdRequest标识一个广告请求，用户可以通过`AdReques.Builder`设置广告请求的参数并生成。
-
-`AdRequest.Builder`主要接口及参数说明：
+AdRequest identifies an ad request，which can use AdReques::Builder to set the parameter of the AdRequest and Build the ad request.
+Main interface and parameter description for AdRequest::Builder,
 
 ***
 
@@ -33,12 +32,12 @@ AdRequest标识一个广告请求，用户可以通过`AdReques.Builder`设置�
 public static Builder pub(String pub)
 ```
 
-**使用**：设置广告请求对应的pub。  
-**参数**：
+**Instruction**：Set corresponding pub for ad request.  
+**Parameter**：
 
-`pub`： 要请求的广告对应的pub标识
+`pub`： corresponding pub ID for requested ad
 
-**返回值**：AdRequest.Builder实例对象。
+**Returned Value**：Return AdRequest::Builder object
 
 ***
 
@@ -46,12 +45,12 @@ public static Builder pub(String pub)
 public static Builder testDeviceId(String testDeviceId)
 ```
 
-**使用**：设置广告请求需要的testDeviceId  
-**参数**：
+**Instruction**：Set testDeviceId needed for ad request
+**Parameter**：
 
-`testDeviceId`： 通常是第三方广告SDK（facebook等）的测试请求参数，一般SDK会从Logcat输出相关testDeviceId的提示信息。
+`testDeviceId`： Corresponding testDeviceId for requested ad is exported from Logcat of regular SDK.
 
-**返回值**： AdRequest.Builder实例对象。
+**Returned Value**：Return AdRequest::Builder object
 
 ***
 
@@ -59,20 +58,18 @@ public static Builder testDeviceId(String testDeviceId)
 public static Builder withOption(AdRequestOption option)
 ```
 
-**使用**：设置广告请求需要的附加参数  
-**参数**：
+**Instruction**：additional parameter needed for setting ad request
 
-`options`： 要请求的广告所需的附加参数。目前只有Native广告需要设置附加参数，使用`AdRequestOption.newNativeBuilder()`构建
+`options`： Additional parameter needed for setting ad request. 
+Currently only Native ads need to set additional parameters, use AdRequestOption::newNativeBuilder() to build NativeAdRequestOptionBuilder, and further build parameter options. 
 
-`NativeAdRequestOptionBuilder`,并进一步构建参数选项。
-
-**返回值**：`AdRequest.Builder`实例对象。
+**Returned Value**：Return AdRequest::Builder object
 
 ## UnionAd
 
-标识一个广告，可以通过一个AdRequest加载广告内容。在使用中我们使用的是它的子类`BannerAdView`(Banner), `InterstitialAd`(插屏广告）, `NativeAd`（原生广告）。、
+To identify an ad, you can load ad content via AdRequest. We usually use its sub-category, AdView(Banner), InterstitialAdial, NativeAd. 
+Main interface and parameter description:
 
-主要接口及参数说明：
 
 ***
 
@@ -80,10 +77,10 @@ public static Builder withOption(AdRequestOption option)
 void setAdListener(AdListener adListener)
 ```
 
-**使用**：设置广告事件监听器，用来监听广告加载的状态，广告是否被点击或打开等。  
-**参数**：
+**Instruction**：Set ad event listener to listen in to the ad loading status, whether ads are clicked or opened. 
+**Parameter**：
 
-`adListener`： 广告加载监听器。
+`adListener`： Ad loading listener
 
 ***
 
@@ -91,16 +88,17 @@ void setAdListener(AdListener adListener)
 void loadAd(AdRequest adRequest)
 ```
 
-**使用**：开始加载广告。  
-**参数**：
+**Instruction**：Start to load ad
+**Parameter**：
 
-`adRequest`： 广告请求对象，包含着广告请求的参数
+`adRequest`：Ad request object, including ad request parameters
 
 ### 5.2.4. AdListener
 
-广告事件监听器，监听广告加载的过程和结果，比如广告加载是否成功，广告是否被点击等。
+Ad event listener, is used to listen in to the loading process and outcome for ads, such as whether ads are successfully loaded or clicked. 
 
-主要接口及参数说明：
+Main interface and parameters, 
+
 
 ***
 
@@ -108,10 +106,10 @@ void loadAd(AdRequest adRequest)
 void onAdLoaded(UnionAd ad)
 ```
 
-**使用**：广告被成功加载。  
-**参数**：
+**Instruction**：Ads are successfully loaded  
+**Parameter**：
 
-`ad`： 被成功加载的广告对象。
+`ad`： Successfully loaded ad object
 
 ***
 
@@ -119,21 +117,20 @@ void onAdLoaded(UnionAd ad)
 void onAdClosed(UnionAd ad)
 ```
 
-**使用**：广告被关闭。  
-**参数**：
+**Instruction**：Ads are closed
+**Parameter**：
 
-`ad`： 被关闭的广告。
-
+`ad`： Closed ads
 ***
 
 ```java
 void onAdShowed(UnionAd ad)
 ```
 
-**使用**：广告被展示。  
-**参数**：
+**Instruction**：Ads are opened 
+**Parameter**：
 
-`ad`： 被打开的广告。
+`ad`：Opened ads
 
 ***
 
@@ -141,10 +138,10 @@ void onAdShowed(UnionAd ad)
 void onAdClicked(UnionAd ad)
 ```
 
-**使用**：广告被点击。  
-**参数**：
+**Instruction**：Ads are clicked
+**Parameter**：
 
-`ad`： 被点击的广告。
+`ad`： Clicked ads
 
 ***
 
@@ -152,43 +149,44 @@ void onAdClicked(UnionAd ad)
 void onAdError(UnionAd ad, AdError error)
 ```
 
-**使用**：广告加载出错。  
-**参数**：
+**Instruction**：Ad loading error
+**Parameter**：
 
-`ad`： 广告加载出错的广告  
-`error`： 广告出错信息
-
+`ad`： Ads showing error when loading 
+`error`： Ad error message
 ## AdError
 
-广告出错的错误信息。包括错误码和详细的错误信息。
-主要错误码如下：
+Ad error message, including error code and detailed error message. 
+Main error codes, 
 
-|错误码|对应值|含义|
+
+|Error code|Corresponding Value|Meaning|
 |---|:---:|---|
-|ERROR_CODE_NETWORK_ERROR|1000|网络错误|
-|ERROR_CODE_NO_FILL|1001|没有匹配的广告|
-|ERROR_CODE_INTERNAL_ERROR|1002|内部错误|
-|ERROR_CODE_SERVER_ERROR|1003|服务器错误|
-|ERROR_CODE_REMOTE_CLOSED|1004|远端被关闭|
+|ERROR_CODE_NETWORK_ERROR|1000|Network error|
+|ERROR_CODE_NO_FILL|1001|No match ads|
+|ERROR_CODE_INTERNAL_ERROR|1002|Internal error|
+|ERROR_CODE_SERVER_ERROR|1003|Server error|
+|ERROR_CODE_REMOTE_CLOSED|1004|Remote server is shut down. |
 
 ## BannerAdView
 
-条幅广告，接口描述见UnionAd。
+Banner ads, please refer to UnionAd for interface details. 
 
 ## InterstitialAd
 
-插屏广告，接口描述见UnionAd，需要注意的是在`onAdLoaded`的时候调用其`show()`方法。
+Interstitial ads, please refer to UnionAd for interface details. Note that developers need to use show when it is onAdLoaded.
 
 ## NativeAd
 
-原生广告，接口描述见UnionAd。  
-原生广告在被加载之后，会以`NativeAdAssets`的形式将原生数据返回，`NativeAdAssets`相关的接口见`NativeAdAssets`。
+Native ads, please refer to UnionAd for interface details. Note that developers need to use show when it is onAdLoaded.
+When native ads are loaded, native data will be returned in the form of NativeAdAssets. Please refer to NativeAdAssets for relevant interface of NativeAdAssets. 
+
 
 ## NativeAdAssets
 
-原生广告返回的数据，包括广告的标题，详细描述，一个图标和一张封面图。图片以`Image`对象的形式返回，可以通过`Image.getUrl()`获取图片地址。
+Returned data of native ads, including Title, Detail description, Ad icon URL and cover picture URL. The picture is returned in the form of an image object. Ad SDK will automatically download corresponding image, and return in the form of drawable, if requestExtraResource is set up when requesting the ad. Drawable will be void if requestExtraResource is not set. Picture URL can be obtained through Image::getURL at this time. 
 
-主要接口及参数说明：
+Main interface and parameter description:
 
 ***
 
@@ -196,8 +194,8 @@ void onAdError(UnionAd ad, AdError error)
 public String getCallToAction()
 ```
 
-**使用**：获取CTA描述。  
-**返回值**：CTA描述。
+**Instruction**：获取CTA描述。  
+**Returned Value**：CTA描述。
 
 ***
 
@@ -205,8 +203,8 @@ public String getCallToAction()
 public String getTitle()
 ```
 
-**使用**：获取原生广告的标题。  
-**返回值**：原生广告的标题。
+**Instruction**：Get native ad title
+**Returned Value**：Return native ad detailed description
 
 ***
 
@@ -214,8 +212,8 @@ public String getTitle()
 public String getDescription()
 ```
 
-**使用**：获取原生广告的广告详细描述信息。  
-**返回值**：原生广告的广告详细描述信息。
+**Instruction**：Get native ad detailed description
+**Returned Value**：Return native ad detailed description
 
 ***
 
@@ -223,26 +221,24 @@ public String getDescription()
 public Image getIcon()
 ```
 
-**使用**：获取原生广告图标。  
-**返回值**：原生广告的图标。
-
+**Instruction**：Get native ad icon
+**Returned Value**：Return native ad icon
 ***
 
 ```java
 public Double getRating()
 ```
 
-**使用**：获取评分。  
-**返回值**：原生广告的评分信息，一般对应应用型广告。
-
+**Instruction**：Get rating
+**Returned Value**：Return native ad rating information, which usually corresponds with app ads. 
 ***
 
 ```java
 public String getPrice()
 ```
 
-**使用**：获取价格信息。  
-**返回值**：原生广告的价格信息
+**Instruction**：Get price information
+**Returned Value**：Return native ad price information
 
 ***
 
@@ -250,8 +246,8 @@ public String getPrice()
 public Image getCover()
 ```
 
-**使用**：获取原生广告的封面大图.(一个）  
-**返回值**：原生广告的封面大图。
+**Instruction**：Get native ad cover image (1)
+**Returned Value**：Return native ad cover image
 
 ***
 
@@ -259,17 +255,16 @@ public Image getCover()
 public List<Image> getCovers()
 ```
 
-**使用**：获取原生广告的封面大图信息。（多个）  
-**返回值**：原生广告的封面大图信息。
+**Instruction**：Get native ad cover image information (multiple)
+**Returned Value**：Return native ad cover image information
 
->注意：`getCover`与`getCovers`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover`获取多张中的其中一张，`getCovers`则可以获取所有封面图片。`getCovers`的使用场景通常为：开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。     
+>Attention：getCover and getCovers are used to retrieve cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with getCover, and all images with getCovers. Developers use getCovers, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
 
 ## NativeAdRequestOptionBuilder
 
-原生广告请求参数的构建类，用来方便的构建原生广告请求中除了通用广告请求参数(pub, testDeviceId)之外的其他参数。  
-`AdRequest.Builder`主要接口及参数说明：
+Native ads request parameter Builder is used to assemble all Native ads parameters, except commom parameters (pub, testDeviceId).
 
-主要接口及参数说明：
+Main interface and parameter description for AdRequest.Builder
 
 ***
 
@@ -277,9 +272,8 @@ public List<Image> getCovers()
 public NativeAdRequestParamBuilder requestCoverImageSize(int width, int height)
 ```
 
-**使用**：只用设置请求封面大图的最佳尺寸。  
-**参数**：
+**Instruction**：Only use for the best size of the cover picture.
+**Parameter**：
 
-`width`:宽度,像素为单位。  
-`height`:高度,像素为单位。
-
+`width`:Width, Pixels 
+`height`:Height, Pixels
