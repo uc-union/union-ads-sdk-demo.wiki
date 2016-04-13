@@ -2,7 +2,7 @@
 
 ***
 
-# 1. Test
+# 1. Package and Release
 
 ## 1.1. Test before Package
 
