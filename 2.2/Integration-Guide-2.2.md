@@ -213,7 +213,7 @@ AdRequest adRequest = AdRequest.newBuilder()
 nativeAd.loadAd(adRequest);
 ```
 
-**`ImageDownloader`：[NativeFragment][native-java]**
+**For more sample codes, please refer to: [NativeFragment][native-java]**
 
 # 6. FAQ
 
