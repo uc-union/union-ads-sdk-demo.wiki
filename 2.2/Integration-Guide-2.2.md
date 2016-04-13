@@ -2,32 +2,33 @@
 
 ***
 
-# 1.术语定义
+# 1.Terms & Definitions
 
-|术语 / 定义|英文对应词|含义|
+|Term |Definition|
 |---|:---:|---|
-|开发者|App Developer|应用开发者|
-|广告提供商|Ad Provider|广告提供商|
-|广告位标识|Pub|对应不同广告位的标识|
+|App Developer|A developer of an app|
+|Ad Provider|The party who provides the ad|
+|Pub|Identifiers for various types of ads, such as banner, interstitial; Use corresponding Pub ID when setting up publisher IDs.|
+# 2.Introduction
+Ad SDK aims at helping developers with simple and fast ad integration. With Ad SDK, developers only need to take a few simple steps to complete integration of various types of ads. 
+Currently, Ad SDK supports Banner, Interstitial Ads and Native Ads. 
 
-# 2.功能简介
-广告SDK 旨在帮助应用开发者简单，快捷的接入广告功能，应用开发者只需简单几步操作即可完成不同类型的广告接入。
-目前广告SDK支持条幅广告（Banner)， 插屏广告(Interstitial Ad)以及原生广告(Native Ad)。
 
- - 条幅广告是以Android View的形式提供给应用开发者，开发者可以自定义其位置，大小。
- - 插屏广告是以插入型UI（半屏对话框或者全屏UI）的形式展现，用户需要完成该UI的交互之后才能回到应用界面。
- - 原生广告则是将广告素材（文字，图片等）提供给应用开发者，由开发者自定义其展现形式的广告。
+ -Banner ad is provided to dvelopers in the form of Android View. Developers can set its placement and size with great flexibility. 
+Interstitial ad is displayed in the form of an inserted UI (half screen dialog box or full-screen UI). Users need to interact with the UI before they go back to the app interface. 
 
-# 3.总体接入流程
-如下为广告SDK接入开发流程，请严格按照流程接入。
+ -Native ad is a type of ads customized by developers with ad materials (text, images) are provided.
+
+# 3.General Integration Process
+Please follow the following steps strictly when integrating the sdk.
 
 ![接入流程图](https://github.com/uc-union/union-ads-sdk-demo/wiki/jieru-sequence.png)
 
-# 4.环境配置
+# 4.Environment Configuration
 
-> 最低系统要求为Android 11。    
+**Note: AdSdkLibrary requires SDK with Android 11 or above.**
 
-**Note: SDK is in the aar format, and will be released on [GitHub](https://github.com/uc-union/union-ads-maven-repository)**
+Union Ad SDK supports 3 ad networks, Facebook, Google and Union. Developers can choose to integrate into one or more of the three. 
 
 ## 4.1. Android Studio (Highly recommended)
 
@@ -82,9 +83,9 @@ Union Ad SDK supports the aggregation of inventories of Facebook and AdMob, you 
 - **[[Facebook Aggregation Guide]]**
 - **[[AdMob Aggregation Guide]]**
 
-# 5. 广告API接入说明
+# 5. 5.API Introduction
 
-**详细的API说明详见 [[API说明-2.2]]**
+**more details refer to [[API Introduction-2.2]]**
 
 ## 5.1. Initialize SDK
 
@@ -104,11 +105,10 @@ public class MyApplication extends Application {
 
 **For more sample codes, please refer to：[UnionAdsSdkSampleApp][app-java] & [AndroidManifest.xml][app-android-manifest-xml]**
 
-### 5.2. 条幅广告(Banner)
+### 5.2. Banner
 
-条幅广告是以Android的`View`的形式提供,以方便应用开发者可以灵活的设置广告的位置和大小。
-
-条幅广告的使用代码示例如下：
+Banner ad is provided to dvelopers in the form of Android View. Developers can set its placement and size with great flexibility. 
+Examples for banner ad codes are listed below,
 
 ```java
 final BannerAdView adView = new BannerAdView(MainActivity.this);
@@ -139,11 +139,11 @@ adView.loadAd(adRequest);
 
 **For more sample codes, please refer to：[BannerFragment][banner-java]**
 
-### 5.3. 插屏广告(Interstitial)
+### 5.3. Interstitial
 
-广告SDK以弹出对话框获或全屏UI的形式提供插屏广告。
+Interstitial ad is displayed in the form of an inserted UI (half screen dialog box or full-screen UI). 
 
-插屏广告的使用代码示例如下：
+Examples for interstitial codes are listed below,
 
 ```java
 final InterstitialAd interstitial = new InterstitialAd(MainActivity.this);  
@@ -175,15 +175,15 @@ interstitial.loadAd(adRequest);
 
 **For more sample codes, please refer to：[InterstitialFragment][interstitial-java]**
 
-### 5.4. 原生广告(Native Ad)
+### 5.4.Native Ad
 
-原生广告是广告SDK提供的可定制性最强的广告，广告SDK只将广告相关的资源返回给应用开发者，由应用开发者自定义其位置，大小和排版。需要注意的是，由于广告SDK内部需要处理一些广告相关的事件，需要应用开发者通过**registerViewForInteraction**将最终展现广告的View与原生广告关联起来。
+Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads. It should be noted that, because the SDK needs to deal with some events related to the ads internally, developers should associate the final View of the ads to the native ads via registerViewForInteraction.
 
-原生广告在发起请求的时候如果使用`AdRequestOption.requestCoverImageSize()`指定广告的大小（广告封面大图的大小），广告SDK会找出与该尺寸最接近的广告返回。
+When Native ads send out requests to designate the specific size for the ads using AdRequestCoverImageSize (the size of the image on the cover), the SDK would find the ads of the most suitable size.
 
 >Note：Native ads will not load images by default，you can use `ImageDownloader` provided by the SDK to load images, if necessary.
 
-原生广告的使用代码示例如下：
+Examples of native ad codes are as follows:
 
 ```java
 final NativeAd nativeAd = new NativeAd(
