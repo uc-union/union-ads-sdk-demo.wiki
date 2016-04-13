@@ -194,8 +194,8 @@ Main interface and parameter description:
 public String getCallToAction()
 ```
 
-**Instruction**：获取CTA描述。  
-**Returned Value**：CTA描述。
+**Instruction**：Get CTA description
+**Returned Value**：CTA description  
 
 ***
 
