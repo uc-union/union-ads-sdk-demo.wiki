@@ -8,13 +8,13 @@
 
 # 2. Environment Configuration
 
-**Note: AdSdkLibrary requires SDK with Android 11 or above.**
+> SDK requires Android SDK level 11 or above.
 
-Union Ad SDK supports 3 ad networks, Facebook, Google and Union. Developers can choose to integrate into one or more of the three. 
+**Note: SDK is released in aar, and you can find it in [GitHub][union-ads-maven-repository-link]**
 
 ## 2.1. Android Studio (Highly recommended)
 
-> If you employ Eclipse as the development environment, please go to [4.2. Eclipse](#42-eclipse)
+> If you employ Eclipse as the development environment, please go to [2.2. Eclipse](#22-eclipse)
 
 Add the following `repositories` info to `build.gradle`
 
@@ -202,6 +202,7 @@ nativeAd.loadAd(adRequest);
 **For more details, see [[FAQ]]**
 
 
+[union-ads-maven-repository-link]: https://github.com/uc-union/union-ads-maven-repository
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle
 [app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml
