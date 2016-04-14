@@ -2,8 +2,6 @@
 
 ***
 
-# Relevant Interfaces and Parameters for API
-
 ## UnionAdsSdk
 
 UnionAdsSDK is the initialization control class of ad SDK, which is mainly used for the initialization of SDK. It needs to be used in `Application.onCreate()`. 
@@ -17,6 +15,7 @@ public static void start(Context context)
 ```
 
 **Instruction**:  The initialization entrance method of SDK. It needs to be called in `Application.onCreate()`. 
+
 **Parameter**:
 
 `Context`： Application Context for Android App.
@@ -35,6 +34,7 @@ public static Builder pub(String pub)
 ```
 
 **Instruction**: Set corresponding pub for ad request.  
+
 **Parameter**:
 
 `pub`: corresponding pub for requested ad
@@ -48,6 +48,7 @@ public static Builder testDeviceId(String testDeviceId)
 ```
 
 **Instruction**: Set `testDeviceId` needed for ad request
+
 **Parameter**:
 
 `testDeviceId`: Corresponding `testDeviceId` for third party ad sdk (Facebook, etc.)  is exported from Logcat by third party ad sdk.
@@ -62,7 +63,7 @@ public static Builder withOption(AdRequestOption option)
 
 **Instruction**: Additional parameter needed for setting ad request
 
-`options`： Additional parameter needed for setting ad request. Currently only Native Ad need to set additional parameters, use `AdRequestOption.newNativeBuilder()` to build [NativeAdRequestOptionBuilder](#NativeAdRequestOptionBuilder), and further build parameter options. 
+`options`： Additional parameter needed for setting ad request. Currently only Native Ad need to set additional parameters, use `AdRequestOption.newNativeBuilder()` to build [NativeAdRequestOptionBuilder](#nativeadrequestoptionbuilder), and further build parameter options. 
 
 **Returned Value**: Return `AdRequest.Builder` object
 
@@ -79,6 +80,7 @@ void setAdListener(AdListener adListener)
 ```
 
 **Instruction**: Set ad event listener to listen in to the ad loading status, whether ads are clicked or showed and so on.
+
 **Parameter**:
 
 `adListener`: Ad loading listener
@@ -90,6 +92,7 @@ void loadAd(AdRequest adRequest)
 ```
 
 **Instruction**: Start to load ad
+
 **Parameter**:
 
 `adRequest`：Ad request object, including ad request parameters
@@ -107,6 +110,7 @@ void onAdLoaded(UnionAd ad)
 ```
 
 **Instruction**: Ads are successfully loaded  
+
 **Parameter**:
 
 `ad`: Successfully loaded ad object
@@ -118,6 +122,7 @@ void onAdClosed(UnionAd ad)
 ```
 
 **Instruction**: Ads are closed
+
 **Parameter**:
 
 `ad`： Closed ads
@@ -129,6 +134,7 @@ void onAdShowed(UnionAd ad)
 ```
 
 **Instruction**: Ads are showed 
+
 **Parameter**:
 
 `ad`: Showed ads
@@ -140,6 +146,7 @@ void onAdClicked(UnionAd ad)
 ```
 
 **Instruction**: Ads are clicked
+
 **Parameter**:
 
 `ad`: Clicked ads
@@ -151,6 +158,7 @@ void onAdError(UnionAd ad, AdError error)
 ```
 
 **Instruction**: Ad loading error
+
 **Parameter**:
 
 `ad`: Ads showing error when loading 
@@ -160,7 +168,7 @@ void onAdError(UnionAd ad, AdError error)
 
 Ad error message, including error code and detailed error message. 
 
-Main error codes, 
+Error codes, 
 
 |Error code|Corresponding Value|Meaning|
 |---|:---:|---|
@@ -172,15 +180,15 @@ Main error codes,
 
 ## BannerAdView
 
-Banner ads, please refer to [UnionAd](#UnionAd) for API details. 
+Banner ads, please refer to [UnionAd](#unionad) for API details. 
 
 ## InterstitialAd
 
-Interstitial ads, please refer to [UnionAd](#UnionAd) for API details. Note that developers need to invoke `show()` when `onAdLoaded` is called back.
+Interstitial ads, please refer to [UnionAd](#unionad) for API details. Note that developers need to invoke `show()` when `onAdLoaded` is called back.
 
 ## NativeAd
 
-Native ads, please refer to [UnionAd](#UnionAd) for API details.
+Native ads, please refer to [UnionAd](#unionad) for API details.
 When native ads are loaded, native ad data will be returned in the form of `NativeAdAssets`. Please refer to [NativeAdAssets](#NativeAdAssets) for more details. 
 
 
@@ -197,6 +205,7 @@ public String getCallToAction()
 ```
 
 **Instruction**: Get CTA description
+
 **Returned Value**: CTA description  
 
 ***
@@ -206,6 +215,7 @@ public String getTitle()
 ```
 
 **Instruction**: Get native ad title
+
 **Returned Value**: Return native ad detailed description
 
 ***
@@ -215,6 +225,7 @@ public String getDescription()
 ```
 
 **Instruction**: Get native ad detailed description
+
 **Returned Value**: Return native ad detailed description
 
 ***
@@ -224,6 +235,7 @@ public Image getIcon()
 ```
 
 **Instruction**: Get native ad icon
+
 **Returned Value**: Return native ad icon
 
 ***
@@ -233,6 +245,7 @@ public Double getRating()
 ```
 
 **Instruction**: Get rating
+
 **Returned Value**: Return native ad rating information, which usually corresponds with app ads. 
 
 ***
@@ -242,6 +255,7 @@ public String getPrice()
 ```
 
 **Instruction**: Get price information
+
 **Returned Value**: Return native ad price information
 
 ***
@@ -251,6 +265,7 @@ public Image getCover()
 ```
 
 **Instruction**: Get native ad cover image (1)
+
 **Returned Value**: Return native ad cover image
 
 ***
@@ -260,6 +275,7 @@ public List<Image> getCovers()
 ```
 
 **Instruction**: Get native ad cover image information (multiple)
+
 **Returned Value**: Return native ad cover image information
 
 >Attention: `getCover()` and `getCovers()` are used to receive cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with `getCover()`, and all images with `getCovers()`. Developers use `getCovers()`, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
@@ -277,7 +293,9 @@ public NativeAdRequestParamBuilder requestCoverImageSize(int width, int height)
 ```
 
 **Instruction**: Only use for the best size of the cover picture.
+
 **Parameter**:
 
 `width`: Width(pt)
+
 `height`: Height(pt)

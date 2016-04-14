@@ -61,9 +61,9 @@ Union Ad SDK supports the aggregation of inventories of Facebook and AdMob, you 
 - **[[Facebook Aggregation Guide]]**
 - **[[AdMob Aggregation Guide]]**
 
-# 2. API Introduction
+# 2. API Reference
 
-**more details refer to [[API Introduction-2.2]]**
+**More details refer to [[API-Reference-2.2]]**
 
 ## 2.1. Initialize SDK
 
