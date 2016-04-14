@@ -2,35 +2,13 @@
 
 ***
 
-# 1.Terms & Definitions
-
-|Term |Definition|
-|---|:---:|---|
-|App Developer|A developer of an app|
-|Ad Provider|The party who provides the ad|
-|Pub|Identifiers for various types of ads, such as banner, interstitial; Use corresponding Pub ID when setting up publisher IDs.|
-# 2.Introduction
-Ad SDK aims at helping developers with simple and fast ad integration. With Ad SDK, developers only need to take a few simple steps to complete integration of various types of ads. 
-Currently, Ad SDK supports Banner, Interstitial Ads and Native Ads. 
-
-
- -Banner ad is provided to dvelopers in the form of Android View. Developers can set its placement and size with great flexibility. 
-Interstitial ad is displayed in the form of an inserted UI (half screen dialog box or full-screen UI). Users need to interact with the UI before they go back to the app interface. 
-
- -Native ad is a type of ads customized by developers with ad materials (text, images) are provided.
-
-# 3.General Integration Process
-Please follow the following steps strictly when integrating the sdk.
-
-![接入流程图](https://github.com/uc-union/union-ads-sdk-demo/wiki/jieru-sequence.png)
-
-# 4.Environment Configuration
+# 1.Environment Configuration
 
 **Note: AdSdkLibrary requires SDK with Android 11 or above.**
 
 Union Ad SDK supports 3 ad networks, Facebook, Google and Union. Developers can choose to integrate into one or more of the three. 
 
-## 4.1. Android Studio (Highly recommended)
+## 1.1. Android Studio (Highly recommended)
 
 > If you employ Eclipse as the development environment, please go to [4.2. Eclipse](#42-eclipse)
 
@@ -54,7 +32,7 @@ dependencies {
 
 **For more details [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
 
-## 4.2. Eclipse
+## 1.2. Eclipse
 
 > Note：If you use Android Studio, you can skip this section.
 
@@ -76,18 +54,18 @@ Follow the steps below,
 
 3. Merge `proguard.txt` into `proguard.pro` of the developer's project.
 
-## 4.3. Aggregate third-party ad network inventory
+## 1.3. Aggregate third-party ad network inventory
 
 Union Ad SDK supports the aggregation of inventories of Facebook and AdMob, you can choose to aggregate one or more of them based on your needs.
 
 - **[[Facebook Aggregation Guide]]**
 - **[[AdMob Aggregation Guide]]**
 
-# 5. 5.API Introduction
+# 2. API Introduction
 
 **more details refer to [[API Introduction-2.2]]**
 
-## 5.1. Initialize SDK
+## 2.1. Initialize SDK
 
 Use `UnionAdsSdk.start()` in `onCreate()` of `Application` to activate and initialize Ad SDK
 
@@ -105,7 +83,7 @@ public class MyApplication extends Application {
 
 **For more sample codes, please refer to：[UnionAdsSdkSampleApp][app-java] & [AndroidManifest.xml][app-android-manifest-xml]**
 
-### 5.2. Banner
+### 2.2. Banner
 
 Banner ad is provided to dvelopers in the form of Android View. Developers can set its placement and size with great flexibility. 
 Examples for banner ad codes are listed below,
@@ -139,7 +117,7 @@ adView.loadAd(adRequest);
 
 **For more sample codes, please refer to：[BannerFragment][banner-java]**
 
-### 5.3. Interstitial
+### 2.3. Interstitial
 
 Interstitial ad is displayed in the form of an inserted UI (half screen dialog box or full-screen UI). 
 
@@ -175,7 +153,7 @@ interstitial.loadAd(adRequest);
 
 **For more sample codes, please refer to：[InterstitialFragment][interstitial-java]**
 
-### 5.4.Native Ad
+### 2.4. Native Ad
 
 Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads. It should be noted that, because the SDK needs to deal with some events related to the ads internally, developers should associate the final View of the ads to the native ads via registerViewForInteraction.
 
@@ -215,9 +193,9 @@ nativeAd.loadAd(adRequest);
 
 **For more sample codes, please refer to: [NativeFragment][native-java]**
 
-# 6. FAQ
+# 3. FAQ
 
-**详见 [[FAQ]]**
+**For more details, see [[FAQ]]**
 
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle
