@@ -38,7 +38,7 @@ dependencies {
 
 ## 2.2. Eclipse
 
-> Note：If you use Android Studio, you can skip this section.
+> Note: If you use Android Studio, you can skip this section.
 
 Download aar to local directory and decompress, you'll get the following directory layout.
 
@@ -83,9 +83,9 @@ public class MyApplication extends Application {
 }
 ```
 
->Note：If `Application` is not defined by the app，you need to derive one and define it in `AndroidManifest.xml`
+>Note: If `Application` is not defined by the app，you need to derive one and define it in `AndroidManifest.xml`
 
-**For more sample codes, please refer to：[UnionAdsSdkSampleApp][app-java] & [AndroidManifest.xml][app-android-manifest-xml]**
+**For more sample codes, please refer to: [UnionAdsSdkSampleApp][app-java] & [AndroidManifest.xml][app-android-manifest-xml]**
 
 ### 3.2. Banner
 
@@ -117,9 +117,9 @@ AdRequest adRequest = AdRequest.newBuilder()
 adView.loadAd(adRequest);
 ```
 
->Note： Currently, banner ads only support using API via source-code. Banner ads do not support using API through direct configuration in xml file. 
+>Note: Currently, banner ads only support using API via source-code. Banner ads do not support using API through direct configuration in xml file. 
 
-**For more sample codes, please refer to：[BannerFragment][banner-java]**
+**For more sample codes, please refer to: [BannerFragment][banner-java]**
 
 ### 3.3. Interstitial
 
@@ -155,7 +155,7 @@ interstitial.loadAd(adRequest);
 
 >Note: You should invoke `show()` in **InterstitialAd** when `onAdLoaded` is called back, or Interstitial won't show correctly.   
 
-**For more sample codes, please refer to：[InterstitialFragment][interstitial-java]**
+**For more sample codes, please refer to: [InterstitialFragment][interstitial-java]**
 
 ### 3.4. Native Ad
 
@@ -163,7 +163,7 @@ Native ads are the type of ads Ad SDK can offer, where developers enjoy the grea
 
 When Native ads send out requests to designate the specific size for the ads using AdRequestCoverImageSize (the size of the image on the cover), the SDK would find the ads of the most suitable size.
 
->Note：Native ads will not load images by default，you can use `ImageDownloader` provided by the SDK to load images, if necessary.
+>Note: Native ads will not load images by default，you can use `ImageDownloader` provided by the SDK to load images, if necessary.
 
 Examples of native ad codes are as follows:
 
