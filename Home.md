@@ -7,7 +7,7 @@
 ### 1. 术语与定义 / Terms & Definitions
 
 |术语|Term|含义/Definition|
-|---|:---:|---|
+|:---:|:---:|---|
 |开发者|App Developer|应用开发者 / A developer of an app|
 |广告提供商|Ad Provider|广告提供商 / The party who provides the ad|
 |广告位标识|Pub|对应不同广告位的标识 / Identifiers for various ad placements|
