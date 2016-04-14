@@ -153,7 +153,7 @@ AdRequest adRequest = AdRequest.newBuilder()
 interstitial.loadAd(adRequest);
 ```
 
->注意：在`onAdLoaded`的时候要调用广告**InterstitialAd**的`show()`方法，否则广告不会展示。   
+>Note: You should invoke `show()` in **InterstitialAd** when `onAdLoaded` is called back, or Interstitial won't show correctly.   
 
 **For more sample codes, please refer to：[InterstitialFragment][interstitial-java]**
 
