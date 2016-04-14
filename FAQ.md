@@ -11,7 +11,8 @@ Check if Ad SDK is implemented according to the steps described in the document,
 ## 1.2. Test
 
 ### 1.2.1. Things to note
-Ad SDK currently supports ads from Facebook, Google and UC Union, and will select ads based on certain strategy and return to users for display. If you want to display ads from a specific source, your test client-side device should satisfy the following requirements on top of certain configuration requirements for SDK backend, 
+
+Ad SDK currently supports ads from Facebook, Google and UC Union, and will select ads based on certain strategy and return to users for display. If you want to display ads from a specific source, your test client-side device should satisfy the following requirements on top of certain configuration requirements for SDK backend.
 
 Googel Ad test, **install the latest Google-play-service**.
 
@@ -52,7 +53,7 @@ If a wrong `pub` is used when displaying ads, error will occur. In the case of e
 
 **For example wwo different `pub` are needed for banner and interstitial ads to differentiate different types of ads.**
 
-### 2.1.4. Crash at first start-up after a clean install【Pay attention to the following problem in Application.onCreate】
+### 2.1.4. Crash at first start-up after a clean install【Pay attention to the following problem in `Application.onCreate`】
 
 On some Android 6.0 devices, crash might occur when you start up the SDK at the first time with a clean install. This is a bug of the Android system. The bug causes crashes because Application.onCreate is not used, and the core initialization process of Ad SDK is not used. 
 
