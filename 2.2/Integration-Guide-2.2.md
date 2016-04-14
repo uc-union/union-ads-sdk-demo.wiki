@@ -2,13 +2,17 @@
 
 ***
 
-# 1.Environment Configuration
+# 1. SDK Introduction
+
+**Please refer to [[Home]]**
+
+# 2. Environment Configuration
 
 **Note: AdSdkLibrary requires SDK with Android 11 or above.**
 
 Union Ad SDK supports 3 ad networks, Facebook, Google and Union. Developers can choose to integrate into one or more of the three. 
 
-## 1.1. Android Studio (Highly recommended)
+## 2.1. Android Studio (Highly recommended)
 
 > If you employ Eclipse as the development environment, please go to [4.2. Eclipse](#42-eclipse)
 
@@ -32,7 +36,7 @@ dependencies {
 
 **For more details [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
 
-## 1.2. Eclipse
+## 2.2. Eclipse
 
 > Note：If you use Android Studio, you can skip this section.
 
@@ -54,18 +58,18 @@ Follow the steps below,
 
 3. Merge `proguard.txt` into `proguard.pro` of the developer's project.
 
-## 1.3. Aggregate third-party ad network inventory
+## 2.3. Aggregate third-party ad network inventory
 
 Union Ad SDK supports the aggregation of inventories of Facebook and AdMob, you can choose to aggregate one or more of them based on your needs.
 
 - **[[Facebook Aggregation Guide]]**
 - **[[AdMob Aggregation Guide]]**
 
-# 2. API Reference
+# 3. API Reference
 
 **More details refer to [[API-Reference-2.2]]**
 
-## 2.1. Initialize SDK
+## 3.1. Initialize SDK
 
 Use `UnionAdsSdk.start()` in `onCreate()` of `Application` to activate and initialize Ad SDK
 
@@ -83,7 +87,7 @@ public class MyApplication extends Application {
 
 **For more sample codes, please refer to：[UnionAdsSdkSampleApp][app-java] & [AndroidManifest.xml][app-android-manifest-xml]**
 
-### 2.2. Banner
+### 3.2. Banner
 
 Banner ad is provided to dvelopers in the form of Android View. Developers can set its placement and size with great flexibility. 
 Examples for banner ad codes are listed below,
@@ -117,7 +121,7 @@ adView.loadAd(adRequest);
 
 **For more sample codes, please refer to：[BannerFragment][banner-java]**
 
-### 2.3. Interstitial
+### 3.3. Interstitial
 
 Interstitial ad is displayed in the form of an inserted UI (half screen dialog box or full-screen UI). 
 
@@ -153,7 +157,7 @@ interstitial.loadAd(adRequest);
 
 **For more sample codes, please refer to：[InterstitialFragment][interstitial-java]**
 
-### 2.4. Native Ad
+### 3.4. Native Ad
 
 Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads. It should be noted that, because the SDK needs to deal with some events related to the ads internally, developers should associate the final View of the ads to the native ads via registerViewForInteraction.
 
@@ -193,7 +197,7 @@ nativeAd.loadAd(adRequest);
 
 **For more sample codes, please refer to: [NativeFragment][native-java]**
 
-# 3. FAQ
+# 4. FAQ
 
 **For more details, see [[FAQ]]**
 

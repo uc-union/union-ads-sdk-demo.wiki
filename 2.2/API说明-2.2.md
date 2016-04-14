@@ -65,13 +65,13 @@ public static Builder withOption(AdRequestOption option)
 
 **参数**：
 
-`options`： 要请求的广告所需的附加参数。目前只有Native广告需要设置附加参数，使用`AdRequestOption.newNativeBuilder()`构建[NativeAdRequestOptionBuilder](#nativeadrequestoptionbuilder),并进一步构建参数选项。
+`options`： 要请求的广告所需的附加参数。目前只有Native广告需要设置附加参数，使用`AdRequestOption.newNativeBuilder()`构建[NativeAdRequestOptionBuilder](#nativeadrequestoptionbuilder)，并进一步构建参数选项。
 
 **返回值**：`AdRequest.Builder`实例对象。
 
 ## UnionAd
 
-标识一个广告，可以通过一个`AdRequest`加载广告内容。在使用中我们使用的是它的子类`BannerAdView`(Banner), `InterstitialAd`(插屏广告）, `NativeAd`（原生广告）。、
+标识一个广告，可以通过一个`AdRequest`加载广告内容。在使用中我们使用的是它的子类`BannerAdView`(Banner), `InterstitialAd`(插屏广告）, `NativeAd`（原生广告）。
 
 主要接口及参数说明：
 
@@ -190,7 +190,7 @@ void onAdError(UnionAd ad, AdError error)
 ## NativeAd
 
 原生广告，接口描述见 [UnionAd](#unionad)。  
-原生广告在被加载之后，会以`NativeAdAssets`的形式将原生数据返回，相关的接口说明见 [NativeAdAssets](#NativeAdAssets)。
+原生广告在被加载之后，会以`NativeAdAssets`的形式将原生数据返回，相关的接口说明见 [NativeAdAssets](#nativeadassets)。
 
 ## NativeAdAssets
 

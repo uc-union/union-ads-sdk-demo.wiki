@@ -189,7 +189,7 @@ Interstitial ads, please refer to [UnionAd](#unionad) for API details. Note that
 ## NativeAd
 
 Native ads, please refer to [UnionAd](#unionad) for API details.
-When native ads are loaded, native ad data will be returned in the form of `NativeAdAssets`. Please refer to [NativeAdAssets](#NativeAdAssets) for more details. 
+When native ads are loaded, native ad data will be returned in the form of `NativeAdAssets`. Please refer to [NativeAdAssets](#nativeadassets) for more details.
 
 
 ## NativeAdAssets
