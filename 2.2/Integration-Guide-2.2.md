@@ -16,7 +16,7 @@
 
 > If you employ Eclipse as the development environment, please go to [2.2. Eclipse](#22-eclipse)
 
-Add the following `repositories` info to `build.gradle`
+Add the following `repositories` info to `build.gradle`, more details in **[build.gradle][global-gradle] line 22-24**
 
 ```gradle
 repositories {
@@ -26,15 +26,13 @@ repositories {
 }
 ```
 
-Add`dependencies` dependency
+Add `dependencies` dependency(usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 44**
 
 ```gradle
 dependencies {
     compile 'com.ucweb.union.ads:unionads:2.2.+'
 }
 ```
-
-**For more details [build.gradle][global-gradle] & [app/build.gradle][app-gradle]**
 
 ## 2.2. Eclipse
 
