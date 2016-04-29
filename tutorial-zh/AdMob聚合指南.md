@@ -1,7 +1,3 @@
-### AdMob聚合指南
-
-***
-
 ## 介绍
 
 详见[Google AdMob官网](https://developers.google.com/admob/android/quick-start)
