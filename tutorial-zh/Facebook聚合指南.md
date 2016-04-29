@@ -1,7 +1,3 @@
-### Facebook聚合指南
-
-***
-
 ## 介绍
 
 详见[Facebook官网](https://developers.facebook.com/docs/audience-network)
