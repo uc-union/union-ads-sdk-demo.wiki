@@ -1,7 +1,3 @@
-### AdMob Aggregation Guide
-
-***
-
 ## Introduction
 
 For more details please visit [Google AdMob official site](https://developers.google.com/admob/android/quick-start)
@@ -18,15 +14,13 @@ In the Android SDK Manager window，select `Extras`> `Google Repository`, and cl
 
 ### Android Studio (Highly recommended)
 
-Add `dependencies` to `build.gradle`
+Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 50**
 
 ```gradle
 dependencies {
     compile 'com.google.android.gms:play-services-ads:8.4.0'
 }
 ```
-
-**For more details: [app/build.gradle][app-gradle]**
 
 ### Eclipse
 
@@ -93,5 +87,9 @@ dependencies {
     }
     ```
 
+## Next Steps
 
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle
+- Follow our guide on [[Initialize SDK]] to start sdk integration.
+
+
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L50

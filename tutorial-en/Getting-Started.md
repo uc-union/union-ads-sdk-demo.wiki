@@ -18,7 +18,7 @@ repositories {
 }
 ```
 
-Add `dependencies` dependency(usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 44**
+Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 44**
 
 ```gradle
 dependencies {
