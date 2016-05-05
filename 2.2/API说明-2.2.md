@@ -1,7 +1,3 @@
-### API说明 - 2.2
-
-***
-
 ## UnionAdsSdk
 
 UnionAdsSdk是广告SDK的初始化控制类，主要用于对SDK的初始化， 必须在程序`Application`的`onCreate()`中调用。

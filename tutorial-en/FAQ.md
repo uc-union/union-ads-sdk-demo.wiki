@@ -62,7 +62,7 @@ If you encounter any problem when using Android SDK, or should you have any opin
 
 - See [[Getting Started]] for starting integration
 
-- See [[API reference]] to explore all APIs in Union Ad SDK.
+- See [[API Reference]] to explore all APIs in Union Ad SDK.
 
 
 [allow-backup-issue-link]: https://code.google.com/p/android-developer-preview/issues/detail?id=2965

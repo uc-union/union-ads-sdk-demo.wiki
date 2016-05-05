@@ -1,7 +1,3 @@
-### API Reference - 2.2
-
-***
-
 ## UnionAdsSdk
 
 UnionAdsSDK is the initialization control class of ad SDK, which is mainly used for the initialization of SDK. It needs to be used in `Application.onCreate()`. 
