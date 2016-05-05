@@ -8,9 +8,27 @@ Check if Ad SDK is implemented according to the steps described in the document,
 
 Ad SDK currently supports ads from Facebook, Google and UC Union, and will select ads based on certain strategy and return to users for display. If you want to display ads from a specific source, your test client-side device should satisfy the following requirements on top of certain configuration requirements for SDK backend.
 
-Googel Ad test, **install the latest Google-play-service**.
+#### Facebook
 
-Facebook ad test, **install the latest version of Facebook and sign in**.
+Be sure:
+
+1. Integrate **the latest version of Facebook Audience Network SDK** in your developing application.
+
+2. Install **the latest version Facebook app** in your test device.
+
+3. Sign in **a facebook account** in Facebook app.
+
+> More refer to [[Facebook Mediation Guide]].
+
+#### AdMob
+
+Be sure:
+
+1. Integrate **the latest Google-play-service-ads SDK** in your developing application.
+
+2. A test device with Google play service installed. (Not necessarily but highly recommended)
+
+> More refer to [[AdMob Mediation Guide]].
 
 ## FAQs
 
