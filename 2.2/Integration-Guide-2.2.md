@@ -197,7 +197,7 @@ nativeAd.loadAd(adRequest);
 
 # 4. FAQ
 
-**For more details, see [[FAQ]]**
+**For more details, see [[Frequently-Asked-Questions]]**
 
 
 [union-ads-maven-repository-link]: https://github.com/uc-union/union-ads-maven-repository

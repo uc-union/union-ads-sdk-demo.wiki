@@ -16,5 +16,5 @@
 - [[AdMob Aggregation Guide]]
 
 **[常见问题/FAQ]**
-- [[常见问题]]
-- [[FAQ]]
+- [[常见问题和解答]]
+- [[Frequently Asked Questions]]
