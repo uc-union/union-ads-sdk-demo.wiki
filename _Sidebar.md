@@ -1,4 +1,5 @@
-<!--**[EN]**
+<!--
+**[EN]**
 
 - [[History Version&Upgrade Guide]]
 - [[Getting Started]]
@@ -25,7 +26,8 @@
 - [[插屏广告]]
 - [[原生广告]]
 - [[常见问题]]
-- [[API说明]]-->
+- [[API说明]]
+-->
 
 **[Release]**
 
