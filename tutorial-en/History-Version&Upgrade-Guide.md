@@ -1,4 +1,8 @@
 ## Versions
+### v2.3
+
+* remove NativeAdRequestOptionBuilder.
+* add ImageFilter，support filter image by user-defined size.
 
 ### v2.2
 
