@@ -2,11 +2,7 @@
 
 > Note: Be sure that SDK is **initialzed** correctly, see [[Initialize SDK]].
 
-Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads. It should be noted that, because the SDK needs to deal with some events related to the ads internally, developers should associate the final View of the ads to the native ads via `registerViewForInteraction`.
-
-When Native ads send out requests to designate the specific size for the ads using `AdRequestCoverImageSize` (the size of the image on the cover), the SDK would find the ads of the most suitable size.
-
-> Note: Native ads will not load images by default，you can use `ImageDownloader` provided by the SDK to load images, if necessary.
+Native ads are the type of ads Ad SDK can offer, where developers enjoy the greatest flexibility. Ad SDK only returns the relevant sources of the ads to the developer, and developer himself would decide the placement, size and layout of the ads.
 
 Example codes are listed below, for a complete example please refer to **[NativeFragment.java][native-java]**
 
@@ -17,11 +13,6 @@ nativeAd.setAdListener(new AdListener() {
     @Override
     public void onAdLoaded(UnionAd ad) {
         NativeAdAssets assets = nativeAd.getNativeAdAssets();
-        // filter covers by user specified size
-        NativeAdAssets.Image cover = ImageFilter.filter(assets.getCovers(), 480, 320);
-        // download cover and display it on an ImageView(mIvCover), if download failed, use the fallback drawable
-        Drawable fallback = null;// specify a fallback drawable here if you need to handler download failed case
-        ImageDownloader.downloadAndDisplayImage(cover, mIvCover, fallback)
         /* ... */
     }
     @Override
@@ -43,8 +34,58 @@ AdRequest adRequest = AdRequest.newBuilder()
 nativeAd.loadAd(adRequest);
 ```
 
-As shown above, after native ad loaded, you can use the helper class `ImageFilter` to filter out the most match cover, and use `ImageDownloader`
-to download and display it on an ImageView if you like. 
+### Register View
+
+The SDK will log the impression and handle the click automatically. Please note that developers must register the ad's view with `NativeAd` instance to enable that.
+
+To make the whole view clickable register the view using:
+
+```java
+registerViewForInteraction(View view, View... clickable)
+```
+
+### Image Filter
+
+Developer can get all the cover images in `NativeAdAssets.Image` by `getCovers()` method in `NativeAdAssets` instance by default. And developer should pick up a appropriate one according to demands.
+
+The SDK provide a helper class `ImageFilter` to help developer to simplify filtering images by passing the expected width & height (dp).
+
+```java
+ImageFilter.filter(List<NativeAdAssets.Image> images, int width, int height)
+```
+
+> `ImageFiler` may return `null` if can not find a matched image approached to expected width & height.
+
+### Image Downloader
+
+Only image width & height, url info are contained in `NativeAdAssets.Image`, so **developer should download and display image by themselves**.
+
+The SDK provide a helper class `ImageDownloader` to help developer to simplify downloading and displaying images.
+
+`ImageDownloader` has the following two usages:
+
+1. Download image and return `Drawable` asynchronously, example codes are listed below:
+
+    ```java
+    ImageDownloader.downloadImage(image, new ImageDownloader.Delegate() {
+        @Override
+        public void onSuccess(Drawable drawable) {
+        }
+    
+        @Override
+        public void onFail() {
+        }
+      })
+    ```
+
+2. Download image and set it to `ImageView` by following two API in different signature:
+
+    ```java
+    ImageDownloader.downloadAndDisplayImage(NativeAdAssets.Image image, ImageView imageView)
+    ImageDownloader.downloadAndDisplayImage(NativeAdAssets.Image image, ImageView imageView, Drawable fallback)
+    ```
+
+    `fallback` is used if download image failed and display the `Drawable` that user specified.
 
 ## DEMO
 
