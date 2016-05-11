@@ -17,6 +17,11 @@ nativeAd.setAdListener(new AdListener() {
     @Override
     public void onAdLoaded(UnionAd ad) {
         NativeAdAssets assets = nativeAd.getNativeAdAssets();
+        // filter covers by user specified size
+        NativeAdAssets.Image cover = ImageFilter.filter(assets.getCovers(), 480, 320);
+        // download cover and display it on an ImageView(mIvCover), if download failed, use the fallback drawable
+        Drawable fallback = null;// specify a fallback drawable here if you need to handler download failed case
+        ImageDownloader.downloadAndDisplayImage(cover, mIvCover, fallback)
         /* ... */
     }
     @Override
@@ -37,6 +42,9 @@ AdRequest adRequest = AdRequest.newBuilder()
         .build();
 nativeAd.loadAd(adRequest);
 ```
+
+As shown above, you can use the helper class `ImageFilter` to filter out the most match cover, and use `ImageDownloader`
+to download and display it on an ImageView if you like. 
 
 ## DEMO
 
