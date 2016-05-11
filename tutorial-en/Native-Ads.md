@@ -43,7 +43,7 @@ AdRequest adRequest = AdRequest.newBuilder()
 nativeAd.loadAd(adRequest);
 ```
 
-As shown above, you can use the helper class `ImageFilter` to filter out the most match cover, and use `ImageDownloader`
+As shown above, after native ad loaded, you can use the helper class `ImageFilter` to filter out the most match cover, and use `ImageDownloader`
 to download and display it on an ImageView if you like. 
 
 ## DEMO
