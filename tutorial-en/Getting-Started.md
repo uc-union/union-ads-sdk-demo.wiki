@@ -1,8 +1,6 @@
 ## Set up the SDK
 
-> SDK requires Android SDK level 11 or above.    
-
-**Note: SDK is released in aar, and you can find it [HERE][union-ads-maven-repository-link]**
+> SDK requires Android SDK level **11 or above**.
 
 ### Android Studio / Gradle (Highly recommended)
 
@@ -30,23 +28,23 @@ dependencies {
 
 > Note: If you use Android Studio, you can skip this section.
 
-Download aar to local directory and decompress, you will get the following directory layout.
+1. Download Union Ad SDK from **[HERE][union-ads-maven-repository-link]**
 
-```
-unionads_xxx.aar
-    |--(Directories)
-    |--AndroidManifest.xml
-    |--proguard.txt
-    |--classes.jar
-```
+2. Decompress the aar file and get the following directory layout:
 
-Follow the steps below:
+    ```
+    unionads_xxx.aar
+        |--(Directories)
+        |--AndroidManifest.xml
+        |--proguard.txt
+        |--classes.jar
+    ```
 
-1. Rename `classes.jar` to `unionads.jar`, and move it into `libs` directory.
+3. Rename `classes.jar` to `unionads.jar`, and move it into `libs` directory.
 
-2. Merge `AndroidManifest.xml` into the one of developer's project.
+4. Merge `AndroidManifest.xml` into the one of developer's project.
 
-3. Merge `proguard.txt` into `proguard.pro` of the developer's project.
+5. Merge `proguard.txt` into `proguard.pro` of the developer's project.
 
 ## Next Steps
 
