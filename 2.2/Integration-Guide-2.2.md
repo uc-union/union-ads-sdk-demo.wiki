@@ -10,7 +10,7 @@
 
 > SDK requires Android SDK level 11 or above.
 
-**Note: SDK is released in aar, and you can find it in [GitHub][union-ads-maven-repository-link]**
+**Note: SDK is released in aar, and you can find it [HERE][union-ads-maven-repository-link]**
 
 ## 2.1. Android Studio (Highly recommended)
 
