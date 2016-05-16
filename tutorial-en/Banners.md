@@ -31,7 +31,11 @@ AdRequest adRequest = AdRequest.newBuilder()
 adView.loadAd(adRequest);
 ```
 
-> Currently, banner ads only support using API via source-code. **Banner ads do not support using API through direct configuration in xml file**.
+> NOTE:
+
+> 1. Banner ads only support using API via source-code. **Banner ads do not support using API through direct configuration in xml file**.
+
+> 2. **ssr@debugbanner** is a test id, be sure that use the one which developer applied for in product code**.
 
 ## DEMO
 

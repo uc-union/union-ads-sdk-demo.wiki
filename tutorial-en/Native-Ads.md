@@ -34,6 +34,8 @@ AdRequest adRequest = AdRequest.newBuilder()
 nativeAd.loadAd(adRequest);
 ```
 
+> NOTE: **ssr@debugnative** is a test id, be sure that use the one which developer applied for in product code**.
+
 ### Register View
 
 The SDK will log the impression and handle the click automatically. Please note that developers must register the ad's view with `NativeAd` instance to enable that.
