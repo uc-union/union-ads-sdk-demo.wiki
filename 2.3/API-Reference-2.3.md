@@ -292,7 +292,7 @@ public List<Image> getCovers()
 
 **Return Value**: Ad cover `Image` object list
 
->Attention: `getCover()` and `getCovers()` are used to receive cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with `getCover()`, and all images with `getCovers()`. Developers use `getCovers()`, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
+> Note: `getCover()` and `getCovers()` are used to receive cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with `getCover()`, and all images with `getCovers()`. Developers use `getCovers()`, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
 
 ***
 
