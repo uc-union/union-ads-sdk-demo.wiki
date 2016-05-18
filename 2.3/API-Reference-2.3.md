@@ -10,14 +10,15 @@ Description,
 public static void start(Context context)
 ```
 
-**Instruction**:  The initialization entrance method of SDK. It needs to be called in `Application.onCreate()`. 
+**Instruction**: The initialization entrance method of SDK. It needs to be called in `Application.onCreate()`
 
 **Parameter**:
 
-`Context`： Application Context for Android App.
+`Context`: Application Context for Android App
 
+***
 
-## AdRequest
+## AdRequest & AdRequest.Builder
 
 `AdRequest` identifies an ad request，which can use `AdRequest.Builder` to set the parameter of the `AdRequest` and Build the ad request.
 
@@ -26,30 +27,30 @@ Description,
 ***
 
 ```java
-public static Builder pub(String pub)
+public Builder pub(String pub)
 ```
 
-**Instruction**: Set corresponding pub for ad request.  
+**Instruction**: Set corresponding pub for ad request
 
 **Parameter**:
 
 `pub`: corresponding pub for requested ad
 
-**Returned Value**: Return `AdRequest.Builder` object
+**Return Value**: `AdRequest.Builder` object
 
 ***
 
 ```java
-public static Builder testDeviceId(String testDeviceId)
+public Builder testDeviceId(String testDeviceId)
 ```
 
 **Instruction**: Set `testDeviceId` needed for ad request
 
 **Parameter**:
 
-`testDeviceId`: Corresponding `testDeviceId` for third party ad sdk (Facebook, etc.)  is exported from Logcat by third party ad sdk.
+`testDeviceId`: Corresponding `testDeviceId` for third party ad sdk (Facebook, etc.)  is exported from Logcat by third party ad sdk
 
-**Returned Value**: Return `AdRequest.Builder` object
+**Return Value**: `AdRequest.Builder` object
 
 ***
 
@@ -59,9 +60,21 @@ public static Builder withOption(AdRequestOption option)
 
 **Instruction**: Additional parameter needed for setting ad request
 
-`options`： Additional parameter needed for setting ad request. 
+`options`: Additional parameter needed for setting ad request
 
-**Returned Value**: Return `AdRequest.Builder` object
+**Return Value**: `AdRequest.Builder` object
+
+***
+
+```java
+public AdRequest build()
+```
+
+**Instruction**: Call to build `AdRequest`
+
+**Return Value**: `AdRequest` object
+
+***
 
 ## UnionAd
 
@@ -75,7 +88,7 @@ Description,
 void setAdListener(AdListener adListener)
 ```
 
-**Instruction**: Set ad event listener to listen in to the ad loading status, whether ads are clicked or showed and so on.
+**Instruction**: Set ad event listener to listen in to the ad loading status, whether ads are clicked or showed and so on
 
 **Parameter**:
 
@@ -91,7 +104,9 @@ void loadAd(AdRequest adRequest)
 
 **Parameter**:
 
-`adRequest`：Ad request object, including ad request parameters
+`adRequest`: Ad request object, including ad request parameters
+
+***
 
 ### AdListener
 
@@ -105,7 +120,7 @@ Description,
 void onAdLoaded(UnionAd ad)
 ```
 
-**Instruction**: Ads are successfully loaded  
+**Instruction**: Ads are successfully loaded
 
 **Parameter**:
 
@@ -121,7 +136,7 @@ void onAdClosed(UnionAd ad)
 
 **Parameter**:
 
-`ad`： Closed ads
+`ad`: Closed ads
 
 ***
 
@@ -129,7 +144,7 @@ void onAdClosed(UnionAd ad)
 void onAdShowed(UnionAd ad)
 ```
 
-**Instruction**: Ads are showed 
+**Instruction**: Ads are showed
 
 **Parameter**:
 
@@ -157,8 +172,11 @@ void onAdError(UnionAd ad, AdError error)
 
 **Parameter**:
 
-`ad`: Ads showing error when loading 
+`ad`: Ads showing error when loading
+
 `error`: Ad error object
+
+***
 
 ## AdError
 
@@ -190,7 +208,7 @@ When native ads are loaded, native ad data will be returned in the form of `Nati
 
 ## NativeAdAssets
 
-Returned data of native ads, including Title, Detail description, Ad icon URL and cover picture URL. The picture is returned in the form of `Image` object. Image URL can be obtained through `Image.getURL()`. 
+Returned data of native ads, including Title, Detail description, Ad icon and cover picture.
 
 Description:
 
@@ -202,7 +220,7 @@ public String getCallToAction()
 
 **Instruction**: Get CTA description
 
-**Returned Value**: CTA description  
+**Return Value**: CTA description
 
 ***
 
@@ -212,7 +230,7 @@ public String getTitle()
 
 **Instruction**: Get native ad title
 
-**Returned Value**: Return native ad detailed description
+**Return Value**: Ad detailed description
 
 ***
 
@@ -222,7 +240,7 @@ public String getDescription()
 
 **Instruction**: Get native ad detailed description
 
-**Returned Value**: Return native ad detailed description
+**Return Value**: Ad detailed description
 
 ***
 
@@ -232,7 +250,7 @@ public Image getIcon()
 
 **Instruction**: Get native ad icon
 
-**Returned Value**: Return native ad icon
+**Return Value**: Ad icon `Image` object
 
 ***
 
@@ -242,7 +260,7 @@ public Double getRating()
 
 **Instruction**: Get rating
 
-**Returned Value**: Return native ad rating information, which usually corresponds with app ads. 
+**Return Value**: Rating information, which usually corresponds with app ads
 
 ***
 
@@ -252,7 +270,7 @@ public String getPrice()
 
 **Instruction**: Get price information
 
-**Returned Value**: Return native ad price information
+**Return Value**: Ad price information
 
 ***
 
@@ -260,9 +278,9 @@ public String getPrice()
 public Image getCover()
 ```
 
-**Instruction**: Get native ad cover image (1)
+**Instruction**: Get the first native ad cover image
 
-**Returned Value**: Return native ad cover image
+**Return Value**: Ad cover `Image` object
 
 ***
 
@@ -270,11 +288,77 @@ public Image getCover()
 public List<Image> getCovers()
 ```
 
-**Instruction**: Get native ad cover image information (multiple)
+**Instruction**: Get all native ad cover image information
 
-**Returned Value**: Return native ad cover image information
+**Return Value**: Ad cover `Image` object list
 
 >Attention: `getCover()` and `getCovers()` are used to receive cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with `getCover()`, and all images with `getCovers()`. Developers use `getCovers()`, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
+
+***
+
+## NativeAdAssets.Image
+
+Native ad image data, including url, width, height and so on.
+
+Description:
+
+***
+
+```java
+public String getUrl()
+```
+
+**Instruction**: Get image's download url
+
+**Return Value**: Image's download url
+
+***
+
+```java
+public int getWidth()
+```
+
+**Instruction**: Get image's width
+
+**Return Value**: Image's witdth(pixel)
+
+***
+
+```java
+public int getHeight()
+```
+
+**Instruction**: Get image's height
+
+**Return Value**: Image's height(pixel)
+
+***
+
+## ImageFilter
+
+Filter an image set by specified size.
+
+Description:
+
+***
+
+```java
+public static NativeAdAssets.Image filter(List<NativeAdAssets.Image> images,
+                                            int widthInDip,
+                                            int heightInDip)
+```
+
+**Instruction**: Filter image set by a specified size(width and height), the width and height parameters should be in the unit of dip. If no image match the specified size, it will return `null` or it will return the most matched image.
+
+**Parameter**:
+
+`images`: Image List to be filtered
+
+`widthInDip`: Expect image width, in the unit of dip
+
+`heightInDip`: Expect image height, in the unit of dip
+
+***
 
 ## ImageDownloader
 
@@ -288,13 +372,13 @@ Description:
 public static void downloadImage(NativeAdAssets.Image image, Delegate delegate)
 ```
 
-**Instruction**： download an image and notify download result with `delegate`.
+**Instruction**: Download an image and notify download result with `delegate`
 
-**Parameter**：
+**Parameter**:
 
-`image`: the image to download。  
+`image`: Image to download
 
-`delegate`: notify interface for download result。
+`delegate`: Notify interface for download result
 
 ***
 
@@ -302,13 +386,13 @@ public static void downloadImage(NativeAdAssets.Image image, Delegate delegate)
 public static void downloadAndDisplayImage(NativeAdAssets.Image image, final ImageView imageView)
 ```
 
-**Instruction**：download an image and display it on an specified `ImageView`.
+**Instruction**: download an image and display it on an specified `ImageView`
 
-**Parameter**：
+**Parameter**:
 
-`image`: the image to download.  
+`image`: Image to download
 
-`imageView`: `ImageView` to display the downloaed image.
+`imageView`: `ImageView` to display the downloaed image
 
 ***
 
@@ -318,36 +402,14 @@ public static void downloadAndDisplayImage(NativeAdAssets.Image image,
                                              final Drawable fallback)
 ```
 
-**Instruction**：download an image,if download succeed,display it on an specified `ImageView`, or display `fallback` on the specified ImageView` if download failed.
+**Instruction**: Download an image, if download succeed, display it on an specified `ImageView` or display `fallback` on the specified ImageView` if download failed.
 
-**Parameter**：
+**Parameter**:
 
-`image`: image to download。  
+`image`: Image to download
 
-`imageView`: `ImageView` to display the downloaded image。
+`imageView`: `ImageView` to display the downloaded image
 
-`fallback`: image to display on the `ImageView` if download failed .
-
-## ImageFilter
-
-filter an image set by specified size.
-
-Description:
+`fallback`: Image to display on the `ImageView` if download failed
 
 ***
-
-```java
-public static NativeAdAssets.Image filter(List<NativeAdAssets.Image> images,
-                                            int widthInDip,
-                                            int heightInDip)
-```
-
-**Instruction**：filter image set by a specified size(width and height) , the width and height parameters should be in the unit of dip. if no image match the specified size, return null; else , return the most matched image.
-
-**Parameter**：
-
-`images`: image set to filter.  
-
-`widthInDip`: expect image width , in the unit of dip.
-
-`heightInDip`: expect image height, in the unit of dip.
