@@ -74,6 +74,28 @@ AudienceNetwork.aar
     </application>
     ```
 
+## 测试
+
+### 展示测试广告
+
+Facebook有提供测试用的广告，当在模拟器上运行时，将默认展示测试广告;要在设备上启动测试广告，只需在广告请求加上`HASH_ID`，代码如下:
+
+```java
+AdRequest request = AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
+```
+
+其中`YOUR_HASH_ID`可以在设备首次加载广告时，在日志中获取，如下图:
+
+![facebook-test-device-id](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-device-id.png)
+
+### 测试广告截图
+
+如果一切顺利，测试广告会如下面截图所示:
+
+![facebook-test-banner-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-banner-example.png)
+
+![facebook-test-interstitial-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-interstitial-example.png)
+
 ## 后续步骤
 
 - 查看 [[AdMob聚合指南]] 以了解AdMob聚合
