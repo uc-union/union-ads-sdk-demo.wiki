@@ -94,7 +94,8 @@ dependencies {
 During development, it is recommended to utilize test ads to avoid generating false impressions. To enable test ads, add the `HASH_ID` before loading an ad:
 
 ```java
-AdRequest request = AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
+AdRequest request =
+    AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
 ```
 
 `YOUR_HASH_ID` is printed to the logcat when you first make a request to load an ad. Example:

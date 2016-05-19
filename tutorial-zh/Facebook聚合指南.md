@@ -81,7 +81,7 @@ AudienceNetwork.aar
 Facebook有提供测试用的广告，当在模拟器上运行时，将默认展示测试广告;要在设备上启动测试广告，只需在广告请求加上`HASH_ID`，代码如下:
 
 ```java
-AdRequest request = 
+AdRequest request =
     AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
 ```
 

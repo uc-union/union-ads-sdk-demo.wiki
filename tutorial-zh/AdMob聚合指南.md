@@ -95,7 +95,8 @@ dependencies {
 在开发阶段，建议使用测试广告以避免产生非法展示，只需在广告请求加上`HASH_ID`，代码如下:
 
 ```java
-AdRequest request = AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
+AdRequest request =
+    AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
 ```
 
 其中`YOUR_HASH_ID`可以在设备首次加载广告时，在日志中获取，如下图:
