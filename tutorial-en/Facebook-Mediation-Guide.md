@@ -77,7 +77,8 @@ Follow the steps below:
 When running on the simulator, test ads will be shown by default. To enable test ads on a device, add the `HASH_ID` before loading an ad:
 
 ```java
-AdRequest request = AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
+AdRequest request =
+    AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
 ```
 
 `YOUR_HASH_ID` is printed to the logcat when you first make a request to load an ad on a device. Example:
@@ -88,9 +89,13 @@ AdRequest request = AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOU
 
 Once you load an ad with test ads, you should see something like this:
 
-![facebook-test-banner-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-banner-example.png)
+* Banner
 
-![facebook-test-interstitial-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-interstitial-example.png)
+    ![facebook-test-banner-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-banner-example.png)
+
+* Interstitial
+
+    ![facebook-test-interstitial-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-interstitial-example.png)
 
 ## Next Steps
 
