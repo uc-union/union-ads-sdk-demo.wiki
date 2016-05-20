@@ -48,15 +48,6 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 
     For Android games which based on Cocos2D, more detials for [union-ads-sdk-cocos-demo][union-ads-sdk-cocos-demo-link]
 
-### Integration Guide
-
-##### Latest version: <u>2.2</u>
-
-- [[Integration Guide-2.2]]
-
-- [[API Reference-2.2]]
-
-<!--
 ### Tutorials
 
 - [[History Version&Upgrade Guide]]
@@ -70,7 +61,6 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 - [[Native Ads]]
 - [[FAQ]]
 - [[API Reference]]
--->
 
 
 ---
@@ -120,15 +110,6 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 
     为基于Cocos2D开发的Android游戏程序设计植入使用，详情请见 [union-ads-sdk-cocos-demo][union-ads-sdk-cocos-demo-link]
 
-### 接入文档
-
-##### 当前最新版本: <u>2.2</u>
-
-- [[接入文档-2.2]]
-
-- [[API说明-2.2]]
-
-<!--
 ### 教程
 
 - [[历史版本&升级指南]]
@@ -142,7 +123,6 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 - [[原生广告]]
 - [[常见问题]]
 - [[API说明]]
--->
 
 
 [union-ads-sdk-unity-demo-link]: https://github.com/uc-union/union-ads-sdk-unity-demo/wiki
