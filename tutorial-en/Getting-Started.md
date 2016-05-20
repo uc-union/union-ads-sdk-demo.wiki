@@ -20,7 +20,7 @@ Add `dependencies` dependency (usually defined in `app/build.gradle`), more deta
 
 ```gradle
 dependencies {
-    compile 'com.ucweb.union.ads:unionads:2.2.+'
+    compile 'com.ucweb.union.ads:unionads:2.3.+'
 }
 ```
 
