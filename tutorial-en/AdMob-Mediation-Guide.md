@@ -104,7 +104,15 @@ AdRequest request =
 
 ### Snapshot For Test Ads
 
-> TODO
+Once you load an ad with **test device id**, you should see something like this:
+
+* Banner
+
+    ![google-test-banner-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/google-test-banner-example.png)
+
+* Interstitial
+
+    ![google-test-interstitial-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/google-test-interstitial-example.png)
 
 ## Next Steps
 

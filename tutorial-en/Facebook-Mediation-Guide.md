@@ -87,7 +87,7 @@ AdRequest request =
 
 ### Snapshot For Test Ads
 
-Once you load an ad with test ads, you should see something like this:
+Once you load an ad with **test device id**, you should see something like this:
 
 * Banner
 
