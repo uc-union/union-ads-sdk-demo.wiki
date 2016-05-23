@@ -36,7 +36,7 @@ interstitial.loadAd(adRequest);
 
 > 1. You should invoke `show()` in **InterstitialAd** when `onAdLoaded` is called back, or Interstitial will not show correctly.
 
-> 2. **ssr@debuginterstitial** is a test id, be sure that use the one which developer **applied for in product code**.
+> 2. **ssr@debuginterstitial** is a test id, **be sure that use the one which developer applied for in product code**.
 
 ## DEMO
 
