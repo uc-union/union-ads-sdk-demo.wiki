@@ -105,7 +105,15 @@ AdRequest request =
 
 ### 测试广告截图
 
-> TODO
+如果一切顺利，测试广告会如下面截图所示:
+
+* 横幅广告
+
+    ![google-test-banner-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/google-test-banner-example.png)
+
+* 插屏广告
+
+    ![google-test-interstitial-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/google-test-interstitial-example.png)
 
 ## 后续步骤
 
