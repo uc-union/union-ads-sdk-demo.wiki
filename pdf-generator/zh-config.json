@@ -1,0 +1,18 @@
+{
+  "lang_md_files" : [
+    "新手入门.md",
+    "聚合指南.md",
+    "Facebook聚合指南.md",
+    "Facebook聚合指南.md",
+    "Facebook聚合指南.md",
+    "横幅广告.md",
+    "插屏广告.md",
+    "原生广告.md",
+    "常见问题.md"
+  ],
+  "next_step":"后续步骤",
+  "api_reference_title":"API 说明",
+  "api_reference":"../2.3/API说明-2.3.md",
+  "output_file":"Union广告SDK接入指南.pdf",
+  "md_dir":"../tutorial-zh"
+}

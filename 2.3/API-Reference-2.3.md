@@ -2,7 +2,7 @@
 
 UnionAdsSDK is the initialization control class of ad SDK, which is mainly used for the initialization of SDK. It needs to be used in `Application.onCreate()`. 
 
-Description,
+Description:
 
 ***
 
@@ -22,7 +22,7 @@ public static void start(Context context)
 
 `AdRequest` identifies an ad request，which can use `AdRequest.Builder` to set the parameter of the `AdRequest` and Build the ad request.
 
-Description,
+Description:
 
 ***
 
@@ -80,7 +80,7 @@ public AdRequest build()
 
 To identify an ad, you can load ad content via `AdRequest`. We usually use its sub-category, `BannerAdView`, `InterstitialAd`, `NativeAd`. 
 
-Description,
+Description:
 
 ***
 
@@ -108,11 +108,11 @@ void loadAd(AdRequest adRequest)
 
 ***
 
-### AdListener
+## AdListener
 
 Ad event listener, is used to listen in to the loading process and outcome for ads, such as whether ads are successfully loaded or clicked. 
 
-Description, 
+Description: 
 
 ***
 
