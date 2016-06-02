@@ -6,7 +6,11 @@ import re
 import optparse
 import json
 
-tmp_dir = 'tmp'
+script_path = os.path.dirname(os.path.realpath(__file__))
+def AdjustPath(path):
+  global script_path
+  return os.path.join(script_path, path)
+tmp_dir = AdjustPath('tmp')
 merge_tmp_file = 'merge.md'
 
 src_lang_md_files = []
@@ -44,7 +48,7 @@ def PreprocessFile(config, src, dest):
   ref = []
   link = {}
   # . read src and filter content
-  with open(src, 'r') as input:
+  with open(AdjustPath(src), 'r') as input:
     is_in_next_step_area = False
     cb_start = True
     for line in input:
@@ -93,7 +97,7 @@ def PreprocessFile(config, src, dest):
   # . replace '.png}' to '.png}\', or img in pdf will be float mode and too large
   content = content.replace('.png)', '.png){widht=80%, height=80%}\\\r\n')
   # . write dest file
-  with open(dest, 'w') as output:
+  with open(AdjustPath(dest), 'w') as output:
     output.write(content)
 
 def PreProcessMdFiles(config):
@@ -107,17 +111,17 @@ def PreProcessMdFiles(config):
 # merge all pages 
 def MergeAllMdFiles(config):
   merged_file_path = os.path.join(tmp_dir, merge_tmp_file)
-  with open(merged_file_path, 'w') as output:
+  with open(AdjustPath(merged_file_path), 'w') as output:
     for i in range(len(config['lang_md_files'])):
       md = dest_lang_md_files[i]
       chapter = config['lang_md_files'][i]
       chapter = u''.join(chapter).encode('utf-8')
       output.write('# ' + chapter[:-3].replace('-',' ') + '\r\n')
-      with open(md, 'r') as input:
+      with open(AdjustPath(md), 'r') as input:
         content = input.read()
         output.write(content)
     output.write('# %s\r\n' % (config['api_reference_title'].encode('utf-8')))
-    with open(os.path.join(config['api_reference']),'r') as input:
+    with open(AdjustPath(config['api_reference']),'r') as input:
       content = input.read();
       output.write(content)
 
@@ -128,10 +132,10 @@ def MergeAllMdFiles(config):
   #--wrap && --columns: not to break line, no use
   #--highlight-style: code block render style
   #cmd = 'pandoc -f markdown+hard_line_breaks -o %s --latex-engine=xelatex  --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=10pt ' % (config['output_file'])
-  cmd = 'pandoc -o %s --latex-engine=xelatex  --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=8pt --template=template.tex' % (config['output_file'])
+  cmd = 'pandoc -o %s --latex-engine=xelatex  --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=8pt --template=%s' % (AdjustPath(config['output_file']), AdjustPath('template.tex'))
 
   cmd = cmd + ' ' + merged_file_path
-  print cmd
+  print '    command:' + cmd
   cmd = u''.join(cmd).encode('utf-8')
   os.system(cmd)
 
@@ -146,7 +150,7 @@ def Prepare(config):
  
 
 def LoadConfig(path):
-  return json.load(file(path))
+  return json.load(file(AdjustPath(path)))
 
 def ParseOptions():
   parser = optparse.OptionParser()
