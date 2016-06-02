@@ -346,8 +346,8 @@ public int getHeight()
 
 ```java
 public static NativeAdAssets.Image filter(List<NativeAdAssets.Image> images,
-                                            int widthInDip,
-                                            int heightInDip)
+                                          int widthInDip,
+                                          int heightInDip)
 ```
 
 **使用**: 根据指定尺寸过滤图片集,指定的宽度,高度参数单位为dip. 如果没有匹配的图片,则返回null; 否则,返回匹配度最高的图片
@@ -371,7 +371,8 @@ public static NativeAdAssets.Image filter(List<NativeAdAssets.Image> images,
 ***
 
 ```java
-public static void downloadImage(NativeAdAssets.Image image, Delegate delegate)
+public static void downloadImage(NativeAdAssets.Image image, 
+                                 Delegate delegate)
 ```
 
 **使用**: 下载一个图片,并通过`Delegate`回调通知下载成功与否
@@ -385,7 +386,8 @@ public static void downloadImage(NativeAdAssets.Image image, Delegate delegate)
 ***
 
 ```java
-public static void downloadAndDisplayImage(NativeAdAssets.Image image, final ImageView imageView)
+public static void downloadAndDisplayImage(NativeAdAssets.Image image, 
+                                           final ImageView imageView)
 ```
 
 **使用**: 下载一个图片,如果下载成功,将其展示在指定的`ImageView`上
@@ -400,8 +402,8 @@ public static void downloadAndDisplayImage(NativeAdAssets.Image image, final Ima
 
 ```java
 public static void downloadAndDisplayImage(NativeAdAssets.Image image,
-                                             final ImageView imageView,
-                                             final Drawable fallback)
+                                           final ImageView imageView,
+                                           final Drawable fallback)
 ```
 
 **使用**: 下载一个图片,如果下载成功,将其展示在指定的`ImageView`上,否则,将`fallback`展示在指定的`ImageView`上

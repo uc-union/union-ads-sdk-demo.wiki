@@ -52,15 +52,15 @@ def PreprocessFile(config, src, dest):
     is_in_next_step_area = False
     cb_start = True
     for line in input:
-      # replace empty or gradle code block mark to xml
-      #if line.find('```') >= 0:
-      #  if cb_start:
-      #    if line.find('gradle') >= 0 or len(line.strip()) < 5:
-      #      line = '```java\r\n'
-      #    cb_start = False
-      #  else:
-      #    line = '```'
-      #    cb_start = True
+      #replace empty or gradle code block mark to xml
+      if line.find('```') >= 0:
+        if cb_start:
+          if line.find('gradle') >= 0 or len(line.strip()) < 5:
+            line = '```zsh\r\n'
+          cb_start = False
+        else:
+          line = '```\r\n'
+          cb_start = True
       #line = line.strip()
       if len(line.strip()) == 0:
         content = content + line 
@@ -95,7 +95,7 @@ def PreprocessFile(config, src, dest):
   for (k,v) in link.items():
     content = content.replace(k,'(%s)'%v)
   # . replace '.png}' to '.png}\', or img in pdf will be float mode and too large
-  content = content.replace('.png)', '.png){widht=80%, height=80%}\\\r\n')
+  content = content.replace('.png)', '.png){width=80%, height=90%}\\\r\n')
   # . write dest file
   with open(AdjustPath(dest), 'w') as output:
     output.write(content)

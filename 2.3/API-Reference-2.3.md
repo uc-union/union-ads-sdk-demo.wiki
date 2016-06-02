@@ -344,8 +344,8 @@ Description:
 
 ```java
 public static NativeAdAssets.Image filter(List<NativeAdAssets.Image> images,
-                                            int widthInDip,
-                                            int heightInDip)
+                                          int widthInDip,
+                                          int heightInDip)
 ```
 
 **Instruction**: Filter image set by a specified size(width and height), the width and height parameters should be in the unit of dip. If no image match the specified size, it will return `null` or it will return the most matched image.
@@ -369,7 +369,8 @@ Description:
 ***
 
 ```java
-public static void downloadImage(NativeAdAssets.Image image, Delegate delegate)
+public static void downloadImage(NativeAdAssets.Image image, 
+                                 Delegate delegate)
 ```
 
 **Instruction**: Download an image and notify download result with `delegate`
@@ -383,7 +384,8 @@ public static void downloadImage(NativeAdAssets.Image image, Delegate delegate)
 ***
 
 ```java
-public static void downloadAndDisplayImage(NativeAdAssets.Image image, final ImageView imageView)
+public static void downloadAndDisplayImage(NativeAdAssets.Image image, 
+                                           final ImageView imageView)
 ```
 
 **Instruction**: download an image and display it on an specified `ImageView`
