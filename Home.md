@@ -62,10 +62,6 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 - [[FAQ]]
 - [[API Reference]]
 
-#### PDF version of Integration Guide
-
-[Download link][integration-guide-pdf-link]
-
 
 ---
 
@@ -127,10 +123,6 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 - [[原生广告]]
 - [[常见问题]]
 - [[API说明]]
-
-#### PDF版接入指南
-
-[下载地址][integration-guide-pdf-link]
 
 
 [union-ads-sdk-unity-demo-link]: https://github.com/uc-union/union-ads-sdk-unity-demo/wiki
