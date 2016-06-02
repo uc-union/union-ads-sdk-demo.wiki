@@ -31,5 +31,6 @@ __pycache__/
 out/
 
 local.properties
-/tmp/
+**/tmp/
 *.pdf
+*.log

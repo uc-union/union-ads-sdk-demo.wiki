@@ -49,14 +49,14 @@ def PreprocessFile(config, src, dest):
     cb_start = True
     for line in input:
       # replace empty or gradle code block mark to xml
-      if line.find('```') >= 0:
-        if cb_start:
-          if line.find('gradle') >= 0 or len(line.strip()) < 5:
-            line = '```java\r\n'
-          cb_start = False
-        else:
-          line = '```'
-          cb_start = True
+      #if line.find('```') >= 0:
+      #  if cb_start:
+      #    if line.find('gradle') >= 0 or len(line.strip()) < 5:
+      #      line = '```java\r\n'
+      #    cb_start = False
+      #  else:
+      #    line = '```'
+      #    cb_start = True
       #line = line.strip()
       if len(line.strip()) == 0:
         content = content + line 
@@ -91,7 +91,7 @@ def PreprocessFile(config, src, dest):
   for (k,v) in link.items():
     content = content.replace(k,'(%s)'%v)
   # . replace '.png}' to '.png}\', or img in pdf will be float mode and too large
-  content = content.replace('.png)', '.png){widht=60%, height=60%}\\')
+  content = content.replace('.png)', '.png){widht=80%, height=80%}\\\r\n')
   # . write dest file
   with open(dest, 'w') as output:
     output.write(content)
@@ -127,7 +127,8 @@ def MergeAllMdFiles(config):
   #--toc: generate 'table of contents'
   #--wrap && --columns: not to break line, no use
   #--highlight-style: code block render style
-  cmd = 'pandoc -f markdown+hard_line_breaks -o %s --latex-engine=xelatex  --toc  --wrap=preserve --columns=280  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=10pt ' % (config['output_file'])
+  #cmd = 'pandoc -f markdown+hard_line_breaks -o %s --latex-engine=xelatex  --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=10pt ' % (config['output_file'])
+  cmd = 'pandoc -o %s --latex-engine=xelatex  --toc  --highlight-style=espresso --indented-code-classes=java,cpp,cs,xml,zsh -V mainfont="WenQuanYi Micro Hei" -V fontsize=8pt --template=template.tex' % (config['output_file'])
 
   cmd = cmd + ' ' + merged_file_path
   print cmd
