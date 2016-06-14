@@ -29,5 +29,7 @@ dependencies {
     compile 'com.unity3d.ads:unity:1.5.6'
 }
 ```
+
+
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L44

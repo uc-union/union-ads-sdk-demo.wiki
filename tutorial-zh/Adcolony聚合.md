@@ -31,32 +31,32 @@ dependencies {
 3. 在`AndroidManifest.xml`中添加下述内容
 
 ```xml
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.VIBRATE" />
 
-    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" /> 
-    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> 
-    <uses-permission android:name="android.permission.VIBRATE" />
-
-    <application android:hardwareAccelerated="true">
-        <activity android:name="com.jirbo.adcolony.AdColonyOverlay"
+<application
+    android:hardwareAccelerated="true">
+    <activity android:name="com.jirbo.adcolony.AdColonyOverlay"
         android:configChanges="keyboardHidden|orientation|screenSize"
         android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen" />
-
-        <activity android:name="com.jirbo.adcolony.AdColonyFullscreen"
+    <activity android:name="com.jirbo.adcolony.AdColonyFullscreen"
         android:configChanges="keyboardHidden|orientation|screenSize"
         android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
-
-        <activity android:name="com.jirbo.adcolony.AdColonyBrowser"
+    <activity android:name="com.jirbo.adcolony.AdColonyBrowser"
         android:configChanges="keyboardHidden|orientation|screenSize"
         android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
-    </application>
+</application>
 ```
+
 4. 在`proguard.pro`中添加下述内容
 
-```
-    -dontwarn com.immersion.** 
-    -dontnote com.immersion.** 
 
 ```
+-dontwarn com.immersion.** 
+-dontnote com.immersion.** 
+```
+
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L44
