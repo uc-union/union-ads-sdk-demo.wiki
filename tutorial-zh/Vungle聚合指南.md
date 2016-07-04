@@ -28,7 +28,7 @@ dependencies {
 }
 ```
 
-3. 在`AndroidManifest.xml`中添加下述内容
+3. 在`AndroidManifest.xml`中添加下述内容,详情见**[AndroidManifest.xml][app-android-manifest-xml]**
 
 ```xml
 <uses-permission android:name="android.permission.INTERNET"/>
