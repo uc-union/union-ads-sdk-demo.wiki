@@ -24,7 +24,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compile 'com.jirbo.adcolony:adcolony:2.3.5'
+    compile 'com.jirbo.adcolony:adcolony-ads:2.3.5'
 }
 ```
 

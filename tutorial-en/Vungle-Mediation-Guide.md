@@ -23,7 +23,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compile 'com.vungle:vungle:3.3.4'
+    compile 'com.vungle:vungle-ads:3.3.4'
 }
 ```
 
