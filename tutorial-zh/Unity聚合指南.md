@@ -26,7 +26,7 @@ repositories {
 
 ```gradle
 dependencies {
-    compile 'com.unity3d.ads:unity-ads:1.5.6'
+    compile 'com.unity3d.ads:unity-ads:1.5.8'
 }
 ```
 
