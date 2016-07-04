@@ -11,7 +11,7 @@
 
 我们已经将通过测试的相关SDK文件托管在GitHub上,开发者可以通过简单gradle配置自动获取相关依赖库文件.
 
-1. 在`build.gradle`中的project配置中加入`repositories`信息，可以参考 **[build.gradle][global-gradle]** 的**第22-24行**
+1. 在`build.gradle`中的project配置中加入`repositories`信息，可以参考 **[build.gradle][global-gradle]**
 
 ```gradle
 repositories {
@@ -21,8 +21,7 @@ repositories {
 }
 ```
 
-2. 添加`dependencies`依赖（通常是在`app/build.gradle`中定义），可以参考 **[app/build.gradle][app-gradle]** 的**第44行**
-
+2. 添加`dependencies`依赖（通常是在`app/build.gradle`中定义），可以参考 **[app/build.gradle][app-gradle]**
 ```gradle
 dependencies {
     compile 'com.vungle:vungle-ads:3.3.4'
@@ -57,5 +56,6 @@ dependencies {
 ```
 
 
-[global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L44
+[global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22-L24
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L55
+[app-android-manifest-xml](https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L46-L50)

@@ -14,7 +14,7 @@ SDK Manager
 
 ### Android Studio / Gradle (强烈推荐)
 
-添加`dependencies`依赖（通常是在`app/build.gradle`中定义），可以参考 **[app/build.gradle][app-gradle]** 的**第50行**
+添加`dependencies`依赖（通常是在`app/build.gradle`中定义），可以参考 **[app/build.gradle][app-gradle]**
 
 
 ```gradle

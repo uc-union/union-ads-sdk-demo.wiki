@@ -16,7 +16,7 @@ public class MyApplication extends Application {
 }
 ```
 
-> Note: If `Application` is not defined by the app，you need to derive one and define it in `AndroidManifest.xml`, please refer to **[AndroidManifest.xml][app-android-manifest-xml] line 11**
+> Note: If `Application` is not defined by the app，you need to derive one and define it in `AndroidManifest.xml`, please refer to **[AndroidManifest.xml][app-android-manifest-xml]**
 
 ## Next Steps
 
@@ -32,4 +32,4 @@ public class MyApplication extends Application {
 
 
 [app-java]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/java/com/ucweb/union/ads/sample/UnionAdsSdkSampleApp.java
-[app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L11
+[app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L10-L16

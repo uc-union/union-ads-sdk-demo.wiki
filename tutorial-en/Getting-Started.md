@@ -6,7 +6,7 @@
 
 > If you employ Eclipse as the development environment, please go to [Eclipse](#eclipse)
 
-Add the following `repositories` info to project section in `build.gradle` file, more details in **[build.gradle][global-gradle] line 22-24**
+Add the following `repositories` info to project section in `build.gradle` file, more details in **[build.gradle][global-gradle]**
 
 ```gradle
 repositories {
@@ -16,11 +16,11 @@ repositories {
 }
 ```
 
-Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 44**
+Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle]**
 
 ```gradle
 dependencies {
-    compile 'com.ucweb.union.ads:unionads:2.3.+'
+    compile 'com.ucweb.union.ads:unionads:2.4.+'
 }
 ```
 
@@ -54,5 +54,5 @@ dependencies {
 
 
 [union-ads-maven-repository-link]: https://github.com/uc-union/union-ads-maven-repository
-[global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22
+[global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22-L24
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L44

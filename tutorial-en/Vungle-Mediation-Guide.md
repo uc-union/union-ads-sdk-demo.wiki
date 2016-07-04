@@ -9,7 +9,7 @@ See [Vungle SDK integration guide](https://support.vungle.com/hc/zh-cn/sections/
 
 ###  AndroidStudio 
 
-1. Add the following `repositories` info to project section in `build.gradle` file, more details in **[build.gradle][global-gradle] line 22-24**
+1. Add the following `repositories` info to project section in `build.gradle` file, more details in **[build.gradle][global-gradle]**
 
 ```gradle
 repositories {
@@ -19,7 +19,7 @@ repositories {
 }
 ```
 
-2. Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 47**
+2. Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle]**
 
 ```gradle
 dependencies {
@@ -27,7 +27,7 @@ dependencies {
 }
 ```
 
-3. Add the following contents to `AndroidManifest.xml`, more details in **[AndroidManifest.xml][app-android-manifest-xml] line 20**.
+3. Add the following contents to `AndroidManifest.xml`, more details in **[AndroidManifest.xml][app-android-manifest-xml]**.
 
 ```xml
 <uses-permission android:name="android.permission.INTERNET"/>
@@ -55,5 +55,6 @@ dependencies {
 ```
 
 
-[global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L44
+[global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22-L24
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L55
+[app-android-manifest-xml](https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L46-L50)

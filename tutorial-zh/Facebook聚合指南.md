@@ -6,7 +6,7 @@
 
 ### Android Studio / Gradle (强烈推荐)
 
-在`build.gradle`中的project配置中加入`repositories`信息，可以参考 **[build.gradle][global-gradle]** 的**第26行**
+在`build.gradle`中的project配置中加入`repositories`信息，可以参考 **[build.gradle][global-gradle]**
 
 
 ```gradle
@@ -17,7 +17,7 @@ repositories {
 
 > 注意：对于中国境内的开发者，如果连接官方maven的速度较慢，可以考虑使用国内的镜像资源，如 [开源中国Maven库](http://maven.oschina.net/help.html)
 
-添加`dependencies`依赖（通常是在`app/build.gradle`中定义），可以参考 **[app/build.gradle][app-gradle]** 的**第47行**
+添加`dependencies`依赖（通常是在`app/build.gradle`中定义），可以参考 **[app/build.gradle][app-gradle]**
 
 
 ```gradle
@@ -26,7 +26,7 @@ dependencies {
 }
 ```
 
-还需要在`AndroidManifest.xml`中添加下述内容，可以参考 **[AndroidManifest.xml][app-android-manifest-xml]** 的**第20行**
+还需要在`AndroidManifest.xml`中添加下述内容，可以参考 **[AndroidManifest.xml][app-android-manifest-xml]**
 
 ```xml
 <application android:label="@string/app_name">
@@ -110,4 +110,4 @@ AdRequest request =
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L26
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L47
-[app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L20
+[app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L27-L30

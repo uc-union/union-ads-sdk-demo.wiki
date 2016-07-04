@@ -14,7 +14,7 @@ In the Android SDK Manager window，select `Extras`> `Google Repository`, and cl
 
 ### Android Studio (Highly recommended)
 
-Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 50**
+Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle]**
 
 ```gradle
 dependencies {

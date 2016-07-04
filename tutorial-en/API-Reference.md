@@ -1,3 +1,7 @@
+## v2.4
+
+[[API Reference 2.3]]
+
 ## v2.3
 
 [[API Reference 2.3]]

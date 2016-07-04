@@ -6,7 +6,7 @@ For more details please go to [Facebook website](https://developers.facebook.com
 
 ### Android Studio / Gradle (Highly recommended)
 
-Add the following `repositories` info to project section of `build.gradle` file, more details in **[build.gradle][global-gradle] line 26**.
+Add the following `repositories` info to project section of `build.gradle` file, more details in **[build.gradle][global-gradle]**.
 
 ```gradle
 repositories {
@@ -14,7 +14,7 @@ repositories {
 }
 ```
 
-Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle] line 47**
+Add `dependencies` dependency (usually defined in `app/build.gradle`), more details in **[app/build.gradle][app-gradle]**
 
 ```gradle
 dependencies {
@@ -22,7 +22,7 @@ dependencies {
 }
 ```
 
-Add the following contents to `AndroidManifest.xml`, more details in **[AndroidManifest.xml][app-android-manifest-xml] line 20**.
+Add the following contents to `AndroidManifest.xml`, more details in **[AndroidManifest.xml][app-android-manifest-xml]**.
 
 ```xml
 <application android:label="@string/app_name">
@@ -106,4 +106,4 @@ Once you load an ad with **test device id**, you should see something like this:
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L26
 [app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L47
-[app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L20
+[app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L27-L30
