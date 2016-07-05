@@ -1,6 +1,6 @@
 ## v2.4
 
-[API Reference](API-Reference)
+[API Reference](2.3/API-Reference)
 
 ## v2.3
 
