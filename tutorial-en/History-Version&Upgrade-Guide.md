@@ -1,5 +1,9 @@
 ## Versions
 
+### v2.4
+
+* add adcolony, vungle, unity video ad support.
+
 ### v2.3
 
 * remove `NativeAdRequestOptionBuilder`.
