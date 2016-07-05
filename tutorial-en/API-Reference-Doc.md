@@ -1,6 +1,6 @@
 ## v2.4
 
-[API Reference](./wiki/2.3/API-Reference.md)
+[API Reference](./2.3/API-Reference.md)
 
 ## v2.3
 
