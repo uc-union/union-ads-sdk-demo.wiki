@@ -4,7 +4,7 @@
 
 ## v2.3
 
-[API Reference!](../2.3/API-Reference.md)
+[API Reference!](2.3/API-Reference.md)
 
 ## v2.2
 
