@@ -60,7 +60,7 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 - [[Interstitial]]
 - [[Native Ads]]
 - [[FAQ]]
-- [[API Reference Doc]]
+- [[API Reference]]
 
 
 ---
@@ -122,7 +122,7 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 - [[插屏广告]]
 - [[原生广告]]
 - [[常见问题]]
-- [[API说明文档]]
+- [[API说明]]
 
 
 [union-ads-sdk-unity-demo-link]: https://github.com/uc-union/union-ads-sdk-unity-demo/wiki
