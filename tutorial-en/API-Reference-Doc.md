@@ -1,6 +1,6 @@
 ## v2.4
 
-[API Reference](./2.3/API-Reference.md)
+[API Reference](./2.3/API-Reference)
 
 ## v2.3
 
