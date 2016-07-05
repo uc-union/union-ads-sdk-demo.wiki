@@ -13,7 +13,7 @@
 - [[Interstitial]]
 - [[Native Ads]]
 - [[FAQ]]
-- [[API Reference]]
+- [[API Reference Doc]]
 
 
 **[中文]**
@@ -31,4 +31,4 @@
 - [[插屏广告]]
 - [[原生广告]]
 - [[常见问题]]
-- [[API说明]]
+- [[API说明文档]]
