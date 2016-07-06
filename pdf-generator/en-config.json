@@ -4,6 +4,9 @@
     "Mediation-Guide.md",
     "Facebook-Mediation-Guide.md",
     "AdMob-Mediation-Guide.md",
+    "Adcolony-Mediation-Guide.md",
+    "Vungle-Mediation-Guide.md",
+    "Unity-Mediation-Guide.md",
     "Initialize-SDK.md",
     "Banners.md",
     "Interstitial.md",
@@ -12,7 +15,7 @@
   ],
   "next_step":"Next Steps",
   "api_reference_title":"API Reference",  
-  "api_reference":"../2.3/API-Reference-2.3.md",
+  "api_reference":"../2.3/API--_---Reference.md",
   "output_file":"Union_Ads_SDK_Integration_Guide.pdf",
   "md_dir":"../tutorial-en"
 }
