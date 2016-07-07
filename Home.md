@@ -10,9 +10,7 @@
 
 |Term|Definition|
 |:---:|---|
-|App Developer|A developer of an app|
-|Ad Provider|The party who provides the ad|
-|Pub|Identifiers for various ad placements|
+|Pub|Identifier for an ad placements|
 
 ### SDK Introduction
 
