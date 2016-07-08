@@ -10,7 +10,8 @@
 
 |Term|Definition|
 |:---:|---|
-|Pub|Identifier for an ad placements|
+|pub|Identifier for an ad placements AKA `placement id`|
+|testDeviceId|A testing hash id for a device when using facebook or admob sdk|
 
 ### SDK Introduction
 
@@ -70,9 +71,8 @@ Ad SDK provides various of adapted variant to satisfy different demand on Androi
 
 |术语|含义|
 |:---:|---|
-|开发者|应用开发者|
-|广告提供商|广告提供商|
-|广告位标识|对应不同广告位的标识|
+|pub|对应不同广告位的标识, 通常称为 `placement id`|
+|testDeviceId|由facebook或admob的sdk生成的, 用以获取测试广告的哈希ID|
 
 ### SDK简介
 
