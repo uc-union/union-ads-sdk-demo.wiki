@@ -11,7 +11,7 @@
 |Term|Definition|
 |:---:|---|
 |pub|Identifier for an ad placements AKA `placement id`|
-|testDeviceId|A testing hash id for a device when using facebook or admob sdk|
+|testDeviceId|A testing hash id for a device fetching test ad when using facebook or admob sdk|
 
 ### SDK Introduction
 
