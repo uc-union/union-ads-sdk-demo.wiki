@@ -85,7 +85,7 @@ AdRequest request =
     AdRequest.newBuilder().testDeviceId("YOUR_HASH_ID").put("YOUR_PUB").build();
 ```
 
-其中`YOUR_HASH_ID`可以在设备首次加载广告时，在日志中获取，如下图:
+其中`YOUR_HASH_ID`可以用测试设备运行目标应用，在每次加载Facebook广告时，会在日志(logcat)打印出来，如下图红框部分:
 
 ![facebook-test-device-id](https://github.com/uc-union/union-ads-sdk-demo/wiki/facebook-test-device-id.png)
 
