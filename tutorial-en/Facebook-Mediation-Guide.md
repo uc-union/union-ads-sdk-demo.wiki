@@ -52,7 +52,7 @@ AudienceNetwork.aar
 
 Follow the steps below:
 
-1. Rename `classes.jar` and put it in the `libs` directory
+1. Rename `classes.jar` into `facebookads.jar` and put it in the `libs` directory
 
 2. Merge the content of `proguard.txt` into `proguard.pro` of the developer's project.
 

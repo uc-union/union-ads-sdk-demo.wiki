@@ -56,7 +56,7 @@ AudienceNetwork.aar
 
 并按照下述步骤操作:
 
-1. 将`classes.jar`改名并放到`libs`目录中
+1. 将`classes.jar`改名成`facebookads.jar`并放到`libs`目录中
 
 2. 将`proguard.txt`的内容合并到应用开发者自己工程的`proguard.pro`中
 
