@@ -21,7 +21,9 @@ public class MyApplication extends Application {
 > 1. If `Application` is not defined by the app, you need to derive one and define it in `AndroidManifest.xml`, please refer to **[AndroidManifest.xml][app-android-manifest-xml]**
 
 > 2. `<AppKey>` is the unique id of your application in uc union system, you can see it in uc union manage console [HERE][uc-union-manage-console-link]
+
 > [Screen Shot]:
+
 > ![appkey-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/appkey-from-union-console.png)
 
 ## Next Steps
