@@ -1,5 +1,10 @@
 ## Versions
 
+### v3.0
+
+* SDK initialize now need one more argument `AppKey`
+* rename `UnionAd` into `Ad`
+
 ### v2.4
 
 * add adcolony, vungle, unity video ad support.
