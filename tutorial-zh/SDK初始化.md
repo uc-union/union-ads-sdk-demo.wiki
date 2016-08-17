@@ -21,7 +21,9 @@ public class MyApplication extends Application {
 > 1. 如果应用没有定义`Application`，需要自己派生一个并在`AndroidManifest.xml`中定义，可以参考 **[AndroidManifest.xml][app-android-manifest-xml]**
 
 > 2. `<AppKey>` 是U盟系统为每个接入广告的应用分配的唯一标识，具体可以在U盟前台获取 [地址][uc-union-manage-console-link]
-> [截图]:
+
+> [示例截图]:
+
 > ![appkey-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/appkey-from-union-console.png)
 
 ## 后续步骤
