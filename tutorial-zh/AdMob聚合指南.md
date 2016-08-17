@@ -12,6 +12,12 @@ SDK Manager
 
 在 Android SDK Manager 窗口中，选择 `Extras` 文件夹下的 `Google Repository`，然后按 **Install Packages（安装程序包）**并接受许可协议以开始下载。如果 **Install Packages（安装程序包）**按钮不能使用，请不要担心。这恰恰说明您已经拥有最新版本，因此无需在 SDK Manager 中进行任何操作。
 
+#### 国内特色问题
+
+Android SDK更新相关问题可以参考 **[这里][android-dev-tools-link]**
+
+对于上文提到的`Google Reponsitory`，可通过 [百度云盘下载][baidu-sdk-extras-link] 获取，下载解压后将解压出的整个文件夹复制或者移动到 `your sdk` 根目录下下，如果已经存在 `extras` 文件夹就替换掉。
+
 ### Android Studio / Gradle (强烈推荐)
 
 添加`dependencies`依赖（通常是在`app/build.gradle`中定义），可以参考 **[app/build.gradle][app-gradle]**
@@ -19,7 +25,7 @@ SDK Manager
 
 ```gradle
 dependencies {
-    compile 'com.google.android.gms:play-services-ads:8.4.0'
+    compile 'com.google.android.gms:play-services-ads:9.0.0'
 }
 ```
 
@@ -121,4 +127,6 @@ AdRequest request =
 - 查看 [[SDK初始化]] 开始SDK接入
 
 
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L50
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L48
+[android-dev-tools-link]: http://www.androiddevtools.cn
+[baidu-sdk-extras-link]: http://pan.baidu.com/s/1kTmlB9d

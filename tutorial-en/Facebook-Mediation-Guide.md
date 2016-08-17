@@ -36,9 +36,13 @@ Add the following contents to `AndroidManifest.xml`, more details in **[AndroidM
 
 > Note： If you use Android Studio，you can skip this section.
 
+#### Download Facebook Audience Network SDK
+
+**NOTE:** Facebook Audience Network SDK is in aar format.
+
 Download the corresponding SDK from official Facebook site [Download Page](https://developers.facebook.com/docs/android/downloads#direct-downloads)
 
-> Note：New Facebook SDK uses aar format
+#### Integrate SDK into your eclipse project
 
 Decompress `AudienceNetwork.aar` locally, you will get the following directory structure.
 
@@ -105,5 +109,5 @@ Once you load an ad with **test device id**, you should see something like this:
 
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L26
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L47
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L45
 [app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L27-L30

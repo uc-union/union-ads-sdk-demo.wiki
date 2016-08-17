@@ -3,10 +3,6 @@
 > Require Android SDK level **14 or above**.
 > For there are still some bugs in the latest Vungle SDK (version 3.3.5),we have to integrate the version 3.3.4 instead.
 
-### Eclipse
-
-See [Vungle SDK integration guide](https://support.vungle.com/hc/zh-cn/sections/200764434-Android).
-
 ###  AndroidStudio 
 
 1. Add the following `repositories` info to project section in `build.gradle` file, more details in **[build.gradle][global-gradle]**
@@ -53,6 +49,10 @@ dependencies {
 -keepattributes Signature
 -keep class dagger.*
 ```
+
+### Eclipse
+
+See [Vungle SDK integration guide](https://support.vungle.com/hc/en-us/sections/200764434-Android).
 
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22-L24

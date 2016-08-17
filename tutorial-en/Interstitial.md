@@ -10,33 +10,33 @@ Example codes are listed below, for a complete example please refer to **[Inters
 final InterstitialAd interstitial = new InterstitialAd(MainActivity.this);  
 interstitial.setAdListener(new AdListener() {
     @Override
-    public void onAdLoaded(UnionAd ad) {
+    public void onAdLoaded(Ad ad) {
         interstitial.show();
     }
     @Override
-    public void onAdClosed(UnionAd ad) {
+    public void onAdClosed(Ad ad) {
     }
     @Override
-    public void onAdShowed(UnionAd ad) {
+    public void onAdShowed(Ad ad) {
     }
     @Override
-    public void onAdClicked(UnionAd ad) {
+    public void onAdClicked(Ad ad) {
     }
     @Override
-    public void onAdError(UnionAd ad, AdError adError) {
+    public void onAdError(Ad ad, AdError adError) {
     }
 });
 AdRequest adRequest = AdRequest.newBuilder()
-        .pub("ssr@debuginterstitial")
+        .pub(<Pub>)
         .build();
 interstitial.loadAd(adRequest);
 ```
 
 > NOTE:
 
-> 1. You should invoke `show()` in **InterstitialAd** when `onAdLoaded` is called back, or Interstitial will not show correctly.
+> 1. You should invoke `show()` of **InterstitialAd** when `onAdLoaded` is called back, or Interstitial will not show correctly
 
-> 2. **ssr@debuginterstitial** is a test id, **be sure that use the one which developer applied for in product code**.
+> 2. `<Pub>` is a unique id for the ad placement, please get it from uc union manager console or your BD
 
 ## DEMO
 

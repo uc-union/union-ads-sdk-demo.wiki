@@ -11,30 +11,34 @@ final NativeAd nativeAd = new NativeAd(
         MainActivity.this);
 nativeAd.setAdListener(new AdListener() {
     @Override
-    public void onAdLoaded(UnionAd ad) {
+    public void onAdLoaded(Ad ad) {
         NativeAdAssets assets = nativeAd.getNativeAdAssets();
         /* ... */
     }
     @Override
-    public void onAdClosed(UnionAd ad) {
+    public void onAdClosed(Ad ad) {
     }
     @Override
-    public void onAdShowed(UnionAd ad) {
+    public void onAdShowed(Ad ad) {
     }
     @Override
-    public void onAdClicked(UnionAd ad) {
+    public void onAdClicked(Ad ad) {
     }
     @Override
-    public void onAdError(UnionAd ad, AdError adError) {
+    public void onAdError(Ad ad, AdError adError) {
     }
 });
 AdRequest adRequest = AdRequest.newBuilder()
-        .pub("ssr@debugnative")
+        .pub(<Pub>)
         .build();
 nativeAd.loadAd(adRequest);
 ```
 
-> NOTE: **ssr@debugnative** is a test id, **be sure that use the one which developer applied for in product code**.
+> NOTE:
+
+> 1. Getting `NativeAdAssets` via `getNativeAdAssets` method of `NativeAd` after `onAdLoaded` is callback or you will get `null`
+
+> 2. `<Pub>` is a unique id for the ad placement, please get it from uc union manager console or your BD
 
 ### Register View
 

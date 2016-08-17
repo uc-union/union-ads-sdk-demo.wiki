@@ -40,9 +40,15 @@ dependencies {
 
 > 注意: 如果开发者是使用Android Studio，可以跳过本节
 
-需要从Facebook官网的[下载页面](https://developers.facebook.com/docs/android/downloads#direct-downloads)下载对应的SDK
+#### 下载Facebook Audience Network SDK
 
-> 注意：新版的Facebook SDK均采用aar格式
+**NOTE:** Facebook Audience Network SDK均采用aar格式
+
+Facebook官网的[下载页面](https://developers.facebook.com/docs/android/downloads#direct-downloads)下载对应的SDK
+
+百度云盘分流: [点击下载][baidu-facebook-sdk-link]
+
+#### 植入SDK到eclipse工程
 
 把`AudienceNetwork.aar`在本地解压，得到如下目录结构
 
@@ -117,5 +123,6 @@ AdRequest request =
 
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L26
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L47
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L45
 [app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L27-L30
+[baidu-facebook-sdk-link]: http://pan.baidu.com/s/1jHKjuUq

@@ -20,7 +20,7 @@ Add `dependencies` dependency (usually defined in `app/build.gradle`), more deta
 
 ```gradle
 dependencies {
-    compile 'com.ucweb.union.ads:unionads:2.4.+'
+    compile 'com.ucweb.union.ads:unionads:3.0.+'
 }
 ```
 
@@ -55,4 +55,4 @@ dependencies {
 
 [union-ads-maven-repository-link]: https://github.com/uc-union/union-ads-maven-repository
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22-L24
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L44
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L42

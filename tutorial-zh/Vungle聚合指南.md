@@ -1,11 +1,7 @@
 ## 环境配置
 
-> 最低系统要求为**Android 11**。
+> 最低系统要求为**Android 14**。
 > 由于Vungle当前最新版3.3.5有bug,故本版本Union Ads SDK接入使用的Vungle SDK版本是3.3.4.
-
-### Eclipse
-
-由于vungle官网的接入是Eclipse接入,这里不再赘述.详见[Vungle官网SDK开发指南](https://support.vungle.com/hc/zh-cn/sections/200764434-Android)
 
 ###  AndroidStudio 
 
@@ -54,6 +50,10 @@ dependencies {
 -keepattributes Signature
 -keep class dagger.*
 ```
+
+### Eclipse
+
+由于vungle官网的接入是Eclipse接入,这里不再赘述.详见[Vungle官网SDK开发指南](https://support.vungle.com/hc/zh-cn/sections/200764434-Android)
 
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22-L24

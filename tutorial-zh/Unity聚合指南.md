@@ -1,12 +1,8 @@
 ## 环境配置
 
-> 最低系统要求为**Android 11**。
+> 最低系统要求为**Android 14**。
 
 详见[Unity官网集成指南](https://unityads.unity3d.com/help/monetization/integration-guide-android).
-
-### Eclipse
-
-请在[Unity GitHub](https://github.com/Applifier/unity-ads-sdk)下载最新的aar格式的SDK文件,自行解压并合并文件到工程.
 
 ###  AndroidStudio 
 
@@ -30,6 +26,11 @@ dependencies {
 }
 ```
 
+### Eclipse
+
+请在[Unity GitHub](https://github.com/Applifier/unity-ads-sdk)下载最新的aar格式的SDK文件,自行解压并合并文件到工程.
+
+
 
 [global-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/build.gradle#L22-L24
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L59
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L57

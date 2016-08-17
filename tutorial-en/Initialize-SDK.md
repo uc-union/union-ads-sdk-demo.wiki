@@ -1,6 +1,6 @@
 ## Initialization
 
-Union Ad SDK **MUST be initialzed** correctly, or it may cause **unexpected crash**.
+Union Ad SDK **MUST be initialzed** correctly, or it may cause **error** ad request is processed.
 
 Use `UnionAdsSdk.start()` in `onCreate()` of `Application` to activate and initialize Ad SDK.
 
@@ -11,12 +11,18 @@ public class MyApplication extends Application {
     @Override
     public void onCreate() {
         ...
-        UnionAdsSdk.start(this);
+        UnionAdsSdk.start(this, <AppKey>);
     }
 }
 ```
 
-> Note: If `Application` is not defined by the app，you need to derive one and define it in `AndroidManifest.xml`, please refer to **[AndroidManifest.xml][app-android-manifest-xml]**
+> Note:
+
+> 1. If `Application` is not defined by the app, you need to derive one and define it in `AndroidManifest.xml`, please refer to **[AndroidManifest.xml][app-android-manifest-xml]**
+
+> 2. `<AppKey>` is the unique id of your application in uc union system, you can see it in uc union manage console [HERE][uc-union-manage-console-link]
+> [Screen Shot]:
+> ![appkey-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/appkey-from-union-console.png)
 
 ## Next Steps
 
@@ -33,3 +39,4 @@ public class MyApplication extends Application {
 
 [app-java]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/java/com/ucweb/union/ads/sample/UnionAdsSdkSampleApp.java
 [app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L10-L16
+[uc-union-manage-console-link]: http://www.uc-union.com/

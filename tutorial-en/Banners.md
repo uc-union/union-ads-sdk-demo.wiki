@@ -10,32 +10,32 @@ Example codes are listed below, for a complete example please refer to **[Banner
 final BannerAdView adView = new BannerAdView(MainActivity.this);
 adView.setAdListener(new AdListener() {
     @Override
-    public void onAdLoaded(UnionAd ad) {
+    public void onAdLoaded(Ad ad) {
     }
     @Override
-    public void onAdClosed(UnionAd ad) {
+    public void onAdClosed(Ad ad) {
     }
     @Override
-    public void onAdShowed(UnionAd ad) {
+    public void onAdShowed(Ad ad) {
     }
     @Override
-    public void onAdClicked(UnionAd ad) {
+    public void onAdClicked(Ad ad) {
     }
     @Override
-    public void onAdError(UnionAd ad, AdError adError) {
+    public void onAdError(Ad ad, AdError adError) {
     }
 });
 AdRequest adRequest = AdRequest.newBuilder()
-        .pub("ssr@debugbanner")
+        .pub(<Pub>)
         .build();
 adView.loadAd(adRequest);
 ```
 
 > NOTE:
 
-> 1. Banner ads only support using API via source-code. **Banner ads do not support using API through direct configuration in xml file**.
+> 1. Banner ads only support using API via source-code. **Banner ads do not support using API through direct configuration in xml file**
 
-> 2. **ssr@debugbanner** is a test id, **be sure that use the one which developer applied for in product code**.
+> 2. `<Pub>` is a unique id for the ad placement, please get it from uc union manager console or your BD
 
 ## DEMO
 

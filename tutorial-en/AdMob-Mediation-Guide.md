@@ -18,7 +18,7 @@ Add `dependencies` dependency (usually defined in `app/build.gradle`), more deta
 
 ```gradle
 dependencies {
-    compile 'com.google.android.gms:play-services-ads:8.4.0'
+    compile 'com.google.android.gms:play-services-ads:9.0.0'
 }
 ```
 
@@ -120,4 +120,4 @@ Once you load an ad with **test device id**, you should see something like this:
 - Follow our guide on [[Initialize SDK]] to start sdk integration.
 
 
-[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L50
+[app-gradle]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/build.gradle#L48

@@ -1,6 +1,6 @@
 ## 初始化
 
-Union广告SDK在使用任何广告功能前**必须初始化**，否则会引发程序**崩溃**等异常情况。
+Union广告SDK在使用任何广告功能前**必须初始化**，否则在广告请求是会返回**错误**。
 
 SDK初始化一般在应用程序`Application`的`onCreate()`中，通过调用`UnionAdsSdk.start()`以启动和初始化广告SDK。
 
@@ -11,12 +11,18 @@ public class MyApplication extends Application {
     @Override
     public void onCreate() {
         ...
-        UnionAdsSdk.start(this);
+        UnionAdsSdk.start(this, <AppKey>);
     }
 }
 ```
 
-> 注意: 如果应用没有定义`Application`，需要自己派生一个并在`AndroidManifest.xml`中定义，可以参考 **[AndroidManifest.xml][app-android-manifest-xml]**
+> 注意:
+
+> 1. 如果应用没有定义`Application`，需要自己派生一个并在`AndroidManifest.xml`中定义，可以参考 **[AndroidManifest.xml][app-android-manifest-xml]**
+
+> 2. `<AppKey>` 是U盟系统为每个接入广告的应用分配的唯一标识，具体可以在U盟前台获取 [地址][uc-union-manage-console-link]
+> [截图]:
+> ![appkey-example](https://github.com/uc-union/union-ads-sdk-demo/wiki/appkey-from-union-console.png)
 
 ## 后续步骤
 
@@ -33,3 +39,4 @@ public class MyApplication extends Application {
 
 [app-java]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/java/com/ucweb/union/ads/sample/UnionAdsSdkSampleApp.java
 [app-android-manifest-xml]: https://github.com/uc-union/union-ads-sdk-demo/blob/master/app/src/main/AndroidManifest.xml#L10-L16
+[uc-union-manage-console-link]: http://www.uc-union.com/
