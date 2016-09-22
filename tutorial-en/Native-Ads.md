@@ -47,8 +47,10 @@ The SDK will log the impression and handle the click automatically. Please note 
 To make the whole view clickable register the view using:
 
 ```java
-registerViewForInteraction(View view, View... clickable)
+registerViewForInteraction(ViewGroup parent, View... clickable)
 ```
+
+`parent` should be the container of all `clickable`.
 
 ### Image Filter
 
