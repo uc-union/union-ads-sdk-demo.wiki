@@ -196,6 +196,12 @@ Native ads, please refer to [Ad](#ad) for API details.
 
 When native ads are loaded, native ad data will be returned in the form of `NativeAdAssets`. Please refer to [NativeAdAssets](#nativeadassets) for more details.
 
+## NativeTemplateAd
+
+Native Ad Template, please refer to [Ad](#ad) for API details.
+
+The color of native ad templetes can be customized，Please refer to [NativeTemplateAdRequestOptionBuilder](#nativetemplateadrequestoptionbuilder) for more details。
+
 
 ## NativeAdAssets
 
@@ -284,6 +290,18 @@ public List<Image> getCovers()
 **Return Value**: Ad cover `Image` object list
 
 > Note: `getCover()` and `getCovers()` are used to receive cover images. If one cover image is returned, then you can get the same cover image information from these two interfaces. If multiple images are returned, you can get one of the images with `getCover()`, and all images with `getCovers()`. Developers use `getCovers()`, when they hope to show multiple covers or that they can choose the most suitable cover from multiple images.      
+
+***
+
+```java
+public View getAdMarkView()
+```
+
+**Instruction**: Get Union Ad mark view。
+
+**Return Value**: Union Ad mark `View` object.
+
+> Note：　Union ad mark is used to identify the ad comes from Union. developer must add the mark to the native ad (suggest in some corner), or their pub will not be approved.
 
 ***
 
@@ -406,3 +424,75 @@ public static void downloadAndDisplayImage(NativeAdAssets.Image image,
 `fallback`: Image to display on the `ImageView` if download failed
 
 ***
+
+
+##NativeTemplateAdRequestOptionBuilder
+
+Use for customize native ad template.
+
+Description:
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder smallSize()
+```
+**Instruction**: set the flag to request small size Ad (320X80).
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder mediumSize()
+```
+**Instruction**: set the flag to request medium size Ad (320X146).
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder largeSize()
+```
+**Instruction**: set the flag to request large size Ad (320X324).
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder typeFace(Typeface typeface)
+```
+**Instruction**: set font, the font will apply to all text in the ad. 
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder backgroundColor(int color)
+```
+**Instruction**: set background color of ad.
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder titleTextColor(int color)
+```
+**Instruction**: set title text color.
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder descriptionTextColor(int color)
+```
+**Instruction**: set description text color. 
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder btnBackgroundColor(int color)
+```
+**Instruction**: set button background color. 
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder btnTextColor(int color)
+```
+**Instruction**: set button text color. 
+
+

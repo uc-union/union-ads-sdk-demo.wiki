@@ -12,6 +12,7 @@
 - [[Banners]]
 - [[Interstitial]]
 - [[Native Ads]]
+- [[Native Ads Template]]
 - [[FAQ]]
 - [[API Reference]]
 
@@ -30,5 +31,6 @@
 - [[横幅广告]]
 - [[插屏广告]]
 - [[原生广告]]
+- [[原生广告模板]]
 - [[常见问题]]
 - [[API说明]]

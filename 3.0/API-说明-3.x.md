@@ -196,6 +196,13 @@ void onAdError(Ad ad, AdError error)
 
 原生广告在被加载之后，会以`NativeAdAssets`的形式将原生数据返回，相关的接口说明见 [NativeAdAssets](#nativeadassets)。
 
+## NativeTemplateAd
+
+原生广告模板，接口描述见 [Ad](#ad)。
+
+原生广告模板的配色方案是可以自定义的，相关的接口说明见[NativeTemplateAdRequestOptionBuilder](#nativetemplateadrequestoptionbuilder)。
+
+
 ## NativeAdAssets
 
 原生广告返回的数据，包括广告的标题、详细描述、图标和封面图等。
@@ -283,6 +290,18 @@ public List<Image> getCovers()
 **返回值**: 原生广告的全部封面大图`Image`对象列表。
 
 > 注意: `getCover()`与`getCovers()`都是用来获取封面图片，如果返回的只有一张封面图片，则从这两个接口可以获取同样的封面图片信息，如果返回的有多张封面图片，则`getCover()`获取多张中的其中一张，`getCovers()`则可以获取所有封面图片。`getCovers()`的使用场景通常为开发者希望展示多张封面或者自己从多张封面中决策出最符合自己展示条件的。     
+
+***
+
+```java
+public View getAdMarkView()
+```
+
+**使用**: 获取U盟广告标识View。
+
+**返回值**: U盟广告标识View
+
+> 注意：　U盟广告标识是用来标识该广告是来自U盟的重要依据，开发者必须将该标识添加到原生广告中（建议放在某个角落，便于清晰标识).不添加该角标是无法通过审核的。
 
 ***
 
@@ -405,3 +424,74 @@ public static void downloadAndDisplayImage(NativeAdAssets.Image image,
 `fallback`: 下载失败的时候展示在`ImageView`上的图片资源
 
 ***
+
+##NativeTemplateAdRequestOptionBuilder
+
+原生广告模板属性自定义设置接口。
+
+主要接口及参数说明:
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder smallSize()
+```
+**使用**: 设置要请求的原生广告模板为小尺寸广告(360X80).
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder mediumSize()
+```
+**使用**: 设置要请求的原生广告模板为中尺寸广告(360X146).
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder largeSize()
+```
+**使用**: 设置要请求的原生广告模板为大尺寸广告(360X324).
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder typeFace(Typeface typeface)
+```
+**使用**: 设置字体，该字体会应用到广告中的所有文字.
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder backgroundColor(int color)
+```
+**使用**: 设置广告背景色.
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder titleTextColor(int color)
+```
+**使用**: 设置标题文字颜色.
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder descriptionTextColor(int color)
+```
+**使用**: 设置描述文字颜色.
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder btnBackgroundColor(int color)
+```
+**使用**: 设置按钮背景颜色.
+
+***
+
+```java
+public NativeTemplateAdRequestOptionBuilder btnTextColor(int color)
+```
+**使用**: 设置按钮文字颜色
+
+
